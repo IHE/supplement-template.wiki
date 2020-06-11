@@ -1,3 +1,7 @@
+## Overall Goal
+This IHE workgroup has the following 7 goals that it wishes to accomplish as part of the effort to adopt a more mature and automated specification publication and usage process in support of profile developers and implementers alike.
+
+## Specific Goals and Objectives
 ### 1.  Provide a mechanism to publish IHE profiles that use "HL7 IG Publisher Tool"
 * Initial scope is new IHE profiles, but future may be papers or other specifications
 ### 2. Provide support for IHE editors
