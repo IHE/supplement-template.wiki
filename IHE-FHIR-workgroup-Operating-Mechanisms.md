@@ -18,7 +18,8 @@
 
 # Issue Tracking
 * Issue tracking is on both of the GitHub repo for discussions and tasks
-* Kanban board https://github.com/IHE/supplement-template/projects/1
+* Kanban board https://github.com/orgs/IHE/projects/3
+  * Note the kanban board is at the IHE level as this project is coordinating multiple repo
 
 # Existing (previous) guidance
 * https://wiki.ihe.net/index.php/Guidance_on_writing_Profiles_of_FHIR
