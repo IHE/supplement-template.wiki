@@ -24,3 +24,5 @@
 # Existing (previous) guidance
 * https://wiki.ihe.net/index.php/Guidance_on_writing_Profiles_of_FHIR
 
+# Interactions with HL7 IG publisher team
+* zulip chat stream for IG Publisher https://chat.fhir.org/#narrow/stream/179252-IG-creation
