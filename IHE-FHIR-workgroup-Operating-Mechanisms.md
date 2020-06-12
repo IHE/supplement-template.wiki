@@ -1,0 +1,21 @@
+# Lead: 
+* co-chair (business): Chris Carr - https://github.com/orgs/IHE/people/ccarr
+* co-chair (technical): John Moehrke - https://github.com/orgs/IHE/people/johnmoehrke
+* co-chair (technical): Jose Costa Teixeira - https://github.com/orgs/IHE/people/costateixeira
+
+# Email discussion group - mostly for administrative discussions and t-con
+* https://groups.google.com/a/ihe.net/forum/?utm_medium=email&utm_source=footer#!forum/ihe-fhir-wg
+* ihe-fhir-wg@ihe.net
+
+# T-Con
+* Occurs every 2 week(s) on Thursday effective Thursday, May 14, 2020 from 11:00 AM to 12:00 PM, (UTC-05:00) Central Time (US & Canada)
+* https://groups.google.com/a/ihe.net/forum/?utm_medium=email&utm_source=footer#!topic/ihe-fhir-wg/0BFJtJ460Qk
+
+# GitHub Repositories
+* template for overall layout, IHE logo, IHE footer, colors https://github.com/IHE/ihe-ig-template
+* Working repo for layout of a supplement https://github.com/IHE/supplement-template
+* There are others that are prototypes
+
+# Issue Tracking
+* Issue tracking is on both of the GitHub repo for discussions and tasks
+* Kanban board https://github.com/IHE/supplement-template/projects/1
