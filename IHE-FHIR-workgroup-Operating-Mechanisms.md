@@ -16,6 +16,7 @@
 * template for overall layout, IHE logo, IHE footer, colors https://github.com/IHE/ihe-ig-template
 * Working repo for layout of a supplement https://github.com/IHE/supplement-template
 * There are others that are prototypes
+* To get rights to these repositories, please contact John Moehrke
 
 # Issue Tracking
 * Issue tracking is on both of the GitHub repo for discussions and tasks
