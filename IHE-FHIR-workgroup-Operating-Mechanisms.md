@@ -6,6 +6,7 @@
 # Email discussion group - mostly for administrative discussions and t-con
 * https://groups.google.com/a/ihe.net/forum/?utm_medium=email&utm_source=footer#!forum/ihe-fhir-wg
 * ihe-fhir-wg@ihe.net
+* to add / remove from this distribution list contact (broken email to try to slow down screen scrapers) jdulkowski @ rsna.org and nknox @ rsna.org
 
 # T-Con
 * Occurs every 2 week(s) on Thursday effective Thursday, May 14, 2020 from 11:00 AM to 12:00 PM, (UTC-05:00) Central Time (US & Canada)
