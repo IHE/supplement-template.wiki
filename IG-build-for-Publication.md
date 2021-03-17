@@ -1,0 +1,54 @@
+This process that works today, might not work tommorrow. History proves this breaks often.
+
+The formal process that HL7 uses will evolve, and that evolution will likely break things
+* [HL7 Process+for+Publishing+a+FHIR+IG](https://confluence.hl7.org/display/FHIR/Process+for+Publishing+a+FHIR+IG)
+
+Here is pseudo-code (shell code) for what seems to work
+
+# For the very first time you are publishing an IG
+
+Given you have an IG named "test-ig", and it is at version "0.1.0"
+
+1. make local clones of ig-registry and fhir-ig-history-template
+  * git clone https://github.com/FHIR/ig-registry.git
+  * git clone https://github.com/HL7/fhir-ig-history-template.git
+2. build your IG as normal
+  * _genonce
+3. build your IG for publication
+  * _genonce -publish http://example.org/test-ig/0.1.0
+4. prepare a folder as if it was your web site
+  * mkdir website
+  * copy ../fhir-ig-history-template/* website/
+5. prepare your package-list.json and put into the website
+  * it needs to properly identify your release
+  * copy package-list.json website
+6. create website/publish.ini;
+```
+  [website]
+  style=fhir.layout
+  server=apache
+  url=http://example.org/test-ig
+  org=Testing
+  no-registry=1
+
+  [feeds]
+  package=package-feed.xml
+  publication=publication-feed.xml
+```
+7. copy your build output to the website 
+  * cp -r output/* website/
+8. make a directory for this version and copy the output there too
+  * mkdir website/0.1.0
+  * cp -r output/* website/0.1.0/
+9. do some more publisher magic
+  * java -jar input-cache/publisher.jar -publish-update -folder website -registry ../ig-registry/fhir-ig-list.json
+10. look to see if php redirects were created
+  * find website -name "*php*" -print
+```
+    website/StructureDefinition/MyPatient/index.php
+    website/0.1.0/StructureDefinition/MyPatient/index.php
+    website/0.1.0/ImplementationGuide/test-ig/index.php
+    website/ImplementationGuide/test-ig/index.php
+```
+# history
+This was transcribed from discussion on [zulip chat](https://chat.fhir.org/#narrow/stream/179252-IG-creation/topic/IG.20publication.3A.20registry.20.26.20history)
