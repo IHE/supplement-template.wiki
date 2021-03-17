@@ -42,13 +42,7 @@ Given you have an IG named "test-ig", and it is at version "0.1.0"
   * cp -r output/* website/0.1.0/
 9. do some more publisher magic
   * java -jar input-cache/publisher.jar -publish-update -folder website -registry ../ig-registry/fhir-ig-list.json
-10. look to see if php redirects were created
-  * find website -name "*php*" -print
-```
-    website/StructureDefinition/MyPatient/index.php
-    website/0.1.0/StructureDefinition/MyPatient/index.php
-    website/0.1.0/ImplementationGuide/test-ig/index.php
-    website/ImplementationGuide/test-ig/index.php
-```
+
+
 # history
 This was transcribed from discussion on [zulip chat](https://chat.fhir.org/#narrow/stream/179252-IG-creation/topic/IG.20publication.3A.20registry.20.26.20history)
