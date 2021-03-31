@@ -39,12 +39,18 @@ Given you have an IG named "test-ig", and it is at version "0.1.0"
   * copy publish.ini www
 7. copy your build output to the website directory
   * copy-recursively output/* www/
+  * overwrite files that exist there
 8. make a directory for this version and copy the output there too
   * mkdir www/0.1.0
   * copy-recursively output/* www/0.1.0/
 9. do some more publisher magic
   * java -jar input-cache/publisher.jar -publish-update -folder www -registry ../ig-registry/fhir-ig-list.json
+  * confirm the build found your IG
+  * "Y" to continue
+  * make sure it succeeded. (note there is a known IOException in the dist-hist)
 10. edit history.html to pull the javascript (.js) from local directory and not http://hl7.org
 
 # history
 This was transcribed from discussion on [zulip chat](https://chat.fhir.org/#narrow/stream/179252-IG-creation/topic/IG.20publication.3A.20registry.20.26.20history)
+
+Alternate script https://confluence.hl7.org/pages/viewpage.action?pageId=104580055
