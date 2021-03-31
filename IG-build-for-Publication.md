@@ -17,12 +17,13 @@ Given you have an IG named "test-ig", and it is at version "0.1.0"
 3. build your IG for publication
   * _genonce -publish http://example.org/test-ig/0.1.0
 4. prepare a folder as if it was your web site
-  * mkdir website
-  * copy ../fhir-ig-history-template/* website/
-5. prepare your package-list.json and put into the website
+  * mkdir www
+  * copy-recursively ../fhir-ig-history-template/* www/
+5. prepare your package-list.json and put into the website directory (keep revision controlled in root of your github)
   * it needs to properly identify your release
+  * documentation on package-list.json https://confluence.hl7.org/display/FHIR/FHIR+IG+PackageList+doco
   * copy package-list.json website
-6. create website/publish.ini;
+6. create publish.ini; (keep revision controlled in root of your github)
 ```
   [website]
   style=fhir.layout
@@ -35,14 +36,15 @@ Given you have an IG named "test-ig", and it is at version "0.1.0"
   package=package-feed.xml
   publication=publication-feed.xml
 ```
-7. copy your build output to the website 
-  * cp -r output/* website/
+  * copy publish.ini www
+7. copy your build output to the website directory
+  * copy-recursively output/* www/
 8. make a directory for this version and copy the output there too
-  * mkdir website/0.1.0
-  * cp -r output/* website/0.1.0/
+  * mkdir www/0.1.0
+  * copy-recursively output/* www/0.1.0/
 9. do some more publisher magic
-  * java -jar input-cache/publisher.jar -publish-update -folder website -registry ../ig-registry/fhir-ig-list.json
-
+  * java -jar input-cache/publisher.jar -publish-update -folder www -registry ../ig-registry/fhir-ig-list.json
+10. edit history.html to pull the javascript (.js) from local directory and not http://hl7.org
 
 # history
 This was transcribed from discussion on [zulip chat](https://chat.fhir.org/#narrow/stream/179252-IG-creation/topic/IG.20publication.3A.20registry.20.26.20history)
