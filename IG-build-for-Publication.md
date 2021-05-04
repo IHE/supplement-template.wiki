@@ -9,21 +9,22 @@ Here is pseudo-code (shell code) for what seems to work
 
 Given you have an IG named "test-ig", and it is at version "0.1.0"
 
-1. make local clones of ig-registry and fhir-ig-history-template
-  * git clone https://github.com/FHIR/ig-registry.git
+1. make local clones of fhir-ig-history-template
   * git clone https://github.com/HL7/fhir-ig-history-template.git
-2. build your IG as normal
+2. make **fork** of ig-registry and clone that branch locally
+  * git clone https://github.com/FHIR/ig-registry.git
+3. build your IG as normal
   * _genonce
-3. build your IG for publication
+4. build your IG for publication
   * _genonce -publish http://example.org/test-ig/0.1.0
-4. prepare a folder as if it was your web site
+5. prepare a folder as if it was your web site
   * mkdir www
   * copy-recursively ../fhir-ig-history-template/* www/
-5. prepare your package-list.json and put into the website directory (keep revision controlled in root of your github)
+6. prepare your package-list.json and put into the website directory (keep revision controlled in root of your github)
   * it needs to properly identify your release
   * documentation on package-list.json https://confluence.hl7.org/display/FHIR/FHIR+IG+PackageList+doco
   * copy package-list.json website
-6. create publish.ini; (keep revision controlled in root of your github)
+7. create publish.ini; (keep revision controlled in root of your github)
 ```
   [website]
   style=fhir.layout
@@ -37,18 +38,19 @@ Given you have an IG named "test-ig", and it is at version "0.1.0"
   publication=publication-feed.xml
 ```
   * copy publish.ini www
-7. copy your build output to the website directory
+8. copy your build output to the website directory
   * copy-recursively output/* www/
   * overwrite files that exist there
-8. make a directory for this version and copy the output there too
+9. make a directory for this version and copy the output there too
   * mkdir www/0.1.0
   * copy-recursively output/* www/0.1.0/
-9. do some more publisher magic
+10. do some more publisher magic
   * java -jar input-cache/publisher.jar -publish-update -folder www -registry ../ig-registry/fhir-ig-list.json
   * confirm the build found your IG
   * "Y" to continue
   * make sure it succeeded. (note there is a known IOException in the dist-hist)
-10. edit history.html to pull the javascript (.js) from local directory and not http://hl7.org
+11. edit history.html to pull the javascript (.js) from local directory and not http://hl7.org
+12. commit the changes to ig-registry to your fork and create pull-request to HL7 authorities
 
 # history
 This was transcribed from discussion on [zulip chat](https://chat.fhir.org/#narrow/stream/179252-IG-creation/topic/IG.20publication.3A.20registry.20.26.20history)
