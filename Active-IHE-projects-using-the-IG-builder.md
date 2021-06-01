@@ -10,6 +10,7 @@
 * PCC - ACDC -- https://github.com/IHE/ACDC -- Keith Boone
 * PCC - DCP -- https://github.com/IHE/DCP -- Andrea Fourquet
 * PCC - PCS -- https://github.com/IHE/PCC.PCS -- Andrea Fourquet
+* RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
 
 ## Joint IHE and HL7 projects
 * PCC / HL7 -- SANER -- https://github.com/HL7/fhir-saner -- Keith Boone
