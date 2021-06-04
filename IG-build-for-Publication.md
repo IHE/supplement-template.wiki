@@ -40,8 +40,8 @@ Given you have an IG named "test-ig", and it is at version "0.1.0"
 ```
   - copy publish.ini www
 1. copy your build output to the website directory
+  - remove previous files/directories to prevent old files from sticking around    
   - copy-recursively output/* www/
-  - overwrite files that exist there
 1. make a directory for this version and copy the output there too
   - mkdir www/0.1.0
   - copy-recursively output/* www/0.1.0/
