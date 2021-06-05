@@ -9,8 +9,8 @@ Here is pseudo-code (shell code) for what seems to work
 
 Given you have an IG named "test-ig", and it is at version "0.1.0"
 
-1. make local clones of fhir-ig-history-template
-  `git clone https://github.com/HL7/fhir-ig-history-template.git`
+1. make local clones of the **IHE** fhir-ig-history-template https://github.com/IHE/fhir-ig-history-template
+  `git clone https://github.com/IHE/fhir-ig-history-template.git`
 1. make **fork** of ig-registry and clone that branch locally
   `git clone https://github.com/FHIR/ig-registry.git`
 1. build your IG as normal
@@ -39,8 +39,7 @@ Given you have an IG named "test-ig", and it is at version "0.1.0"
   publication=publication-feed.xml
 ```
   - copy publish.ini www
-1. copy your build output to the website directory
-  - remove previous files/directories to prevent old files from sticking around    
+1. copy your build output to the website directory, overwriting
   - copy-recursively output/* www/
 1. make a directory for this version and copy the output there too
   - mkdir www/0.1.0
@@ -50,13 +49,12 @@ Given you have an IG named "test-ig", and it is at version "0.1.0"
   - confirm the build found your IG
   - "Y" to continue
   - make sure it succeeded. (note there is a known IOException in the dist-hist)
-1. edit history.html to pull the javascript (.js) from local directory and not http://hl7.org
-1. commit the changes to ig-registry to your fork and create pull-request to HL7 authorities
-1. copy the whole www website into the proper place for the profiles.ihe.net --> the Publications repo https://github.com/IHE/publications
+1. copy the whole www website into the proper place in the `publications` repo for the profiles.ihe.net --> the Publications repo https://github.com/IHE/publications
 1. add your version specific sub-folder to the `robots.txt` at the root of profiles.ihe.net. This prevents searches (e.g., google) from recommending anything other than formal publication folder. --> https://github.com/IHE/publications
 1. follow the publications process for quality checks and publication. (Any quality check failures, likely require changes to the IG build)
 1. commit IG project changes to the IG project github repo
 1. tag the project IG repo with this version details -- https://github.com/IHE/publications/wiki/Revision-Management
+1. commit the changes to ig-registry to your fork and create pull-request to HL7 authorities
 
 # history
 This was transcribed from discussion on [zulip chat](https://chat.fhir.org/#narrow/stream/179252-IG-creation/topic/IG.20publication.3A.20registry.20.26.20history)
