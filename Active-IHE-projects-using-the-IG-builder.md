@@ -1,13 +1,11 @@
 ## Formal projects
 * ITI - FormatCode -- https://github.com/IHE/FormatCode -- John Moehrke
 * ITI - MHD -- https://github.com/IHE/ITI.MHD -- John Moehrke
-* Pharm - vaccine -- https://github.com/IHE/pharm-vaccination -- Jose Costa Teixeira
-* Pharm - pharmacy medication record -- https://github.com/IHE/pharm-medicationrecord -- Jose Costa Teixeira
-* Pharm - Pharmacy supply -- https://github.com/IHE/pharm-supply -- Jose Costa Teixeira
+* ITI - PIXm -- https://github.com/IHE/ITI.PIXm -- John Moehrke
+* ITI - PDQm -- https://github.com/IHE/ITI.PDQm -- Dave Pyke
 * Pharm - Pharm-mma -- https://github.com/IHE/pharm-mma -- Jose Costa Teixeira
 * Device - sdpi-fhir -- https://github.com/IHE/sdpi-fhir -- Todd Cooper
 * PCC - DCP -- https://github.com/IHE/DCP -- Bryn Rhodes
-* PCC - ACDC -- https://github.com/IHE/ACDC -- Keith Boone
 * PCC - DCP -- https://github.com/IHE/DCP -- Andrea Fourquet
 * PCC - PCS -- https://github.com/IHE/PCC.PCS -- Andrea Fourquet
 * RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
@@ -15,12 +13,16 @@
 ## Joint IHE and HL7 projects
 * PCC / HL7 -- SANER -- https://github.com/HL7/fhir-saner -- Keith Boone
 
+## unknown
+* Pharm - vaccine -- https://github.com/IHE/pharm-vaccination -- Jose Costa Teixeira
+* Pharm - pharmacy medication record -- https://github.com/IHE/pharm-medicationrecord -- Jose Costa Teixeira
+* Pharm - Pharmacy supply -- https://github.com/IHE/pharm-supply -- Jose Costa Teixeira
+
 ## Experimental and not IHE endorsed (likely advanced work toward a formal project)
-* ITI - PDQm -- https://github.com/IHE/ITI.PDQm -- Dave Pyke
-* ITI - PIXm -- https://github.com/IHE/ITI.PIXm -- John Moehrke
 * ITI - PMIR -- https://github.com/IHE/ITI.PMIR -- John Moehrke
 * ITI - mCSD -- https://github.com/IHE/ITI.mCSD -- Luke Dunkin
 * PCC/ITI - QEDm -- https://github.com/IHE/QEDm -- tbd
+* PCC - ACDC -- https://github.com/IHE/ACDC -- Keith Boone
 
 ## Other repos not using IG builder
 * PCC - RECON -- http://github.com/IHE/RECON --- stale?
