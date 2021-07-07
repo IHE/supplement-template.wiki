@@ -1,6 +1,8 @@
-## Formal projects
+## Formal Published IG 
 * ITI - FormatCode -- https://github.com/IHE/FormatCode -- John Moehrke
 * ITI - MHD -- https://github.com/IHE/ITI.MHD -- John Moehrke
+
+## Formal projects developing IG
 * ITI - PIXm -- https://github.com/IHE/ITI.PIXm -- John Moehrke
 * ITI - PDQm -- https://github.com/IHE/ITI.PDQm -- Dave Pyke
 * Pharm - Pharm-mma -- https://github.com/IHE/pharm-mma -- Jose Costa Teixeira
