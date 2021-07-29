@@ -1,13 +1,13 @@
-This process that works today, might not work tommorrow. History proves this breaks often.
+This process that works today, might not work tomorrow. History proves this breaks often.
 
 The formal process that HL7 uses will evolve, and that evolution will likely break things
-* [HL7 Process+for+Publishing+a+FHIR+IG](https://confluence.hl7.org/display/FHIR/Process+for+Publishing+a+FHIR+IG)
+* [HL7 Process+for+Publishing+a+FHIR+IG](https://confluence.hl7.org/display/FHIR/HL7+Process+for+Publishing+a+FHIR+IG)
 
 Here is pseudo-code (shell code) for what seems to work
 
 # For the very first time you are publishing an IG
 
-Given you have an IG named "test-ig", and it is at version "0.1.0"
+Given you have an IG named "test-ig", in the XXX IHE domain, and it is at version "0.1.0"
 
 1. make local clones of the **IHE** fhir-ig-history-template https://github.com/IHE/fhir-ig-history-template
   `git clone https://github.com/IHE/fhir-ig-history-template.git`
@@ -16,7 +16,7 @@ Given you have an IG named "test-ig", and it is at version "0.1.0"
 1. build your IG as normal
   `_genonce`
 1. build your IG for publication
-  `_genonce -publish http://example.org/test-ig/0.1.0`
+  `_genonce -publish https://profiles.ihe.net/XXX/test-ig/0.1.0`
 1. prepare a folder as if it was your web site
 >   1. First time, this is just a folder that is empty `mkdir www`
 >   1. else, grab everything for your IG as current publications github repo --> https://github.com/IHE/publications
@@ -24,13 +24,14 @@ Given you have an IG named "test-ig", and it is at version "0.1.0"
 1. prepare your package-list.json and put into the website directory (keep revision controlled in root of your github)
   - it needs to properly identify your release
   - documentation on package-list.json https://confluence.hl7.org/display/FHIR/FHIR+IG+PackageList+doco
-  - copy package-list.json website
+  - copy package-list.json www
+    - overwrite the package-list.json that exists 
 1. create publish.ini; (keep revision controlled in root of your github)
 ```
   [website]
   style=fhir.layout
   server=apache
-  url=http://example.org/test-ig
+  url=https://profiles.ihe.net/XXX/test-ig
   org=Testing
   no-registry=1
 
