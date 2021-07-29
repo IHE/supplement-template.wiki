@@ -53,6 +53,7 @@ Given you have an IG named "test-ig", in the XXX IHE domain, and it is at versio
 1. copy the whole www website into the proper place in the `publications` repo for the profiles.ihe.net --> the Publications repo https://github.com/IHE/publications
 1. add your version specific sub-folder to the `robots.txt` at the root of profiles.ihe.net. This prevents searches (e.g., google) from recommending anything other than formal publication folder. --> https://github.com/IHE/publications
 1. follow the publications process for quality checks and publication. (Any quality check failures, likely require changes to the IG build)
+1. update appropriate domain index.html to reference properly the new release
 1. commit IG project changes to the IG project github repo
 1. tag the project IG repo with this version details -- https://github.com/IHE/publications/wiki/Revision-Management
 1. commit the changes to ig-registry to your fork and create pull-request to HL7 authorities
