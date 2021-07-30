@@ -51,17 +51,18 @@ Given you have an IG named "test-ig", in the XXX IHE domain, and it is at versio
   - "Y" to continue
   - make sure it succeeded. (note there is a known IOException in the dist-hist)
 12. copy the whole www website into the proper place in the `publications` repo for the profiles.ihe.net --> the Publications repo https://github.com/IHE/publications
-13. add your version specific sub-folder to the `robots.txt` at the root of profiles.ihe.net. This prevents searches (e.g., google) from recommending anything other than formal publication folder. --> https://github.com/IHE/publications
-14. add to the fhir/package-feed.xml the \<item\> from your www folder. This enables simplifier IG registry to detect your new IG content.
+13. add your version specific sub-folder to the `robots.txt` at the root of `profiles.ihe.net`. This prevents searches (e.g., google) from recommending anything other than formal publication folder. --> https://github.com/IHE/publications
+14. add to the `fhir/package-feed.xml` the `\<item\>` from your `www/package-feed.xml` (the IG build creates this package-feed.xml). This enables simplifier IG registry to detect your new IG content.
 15. follow the publications process for quality checks and publication. (Any quality check failures, likely require changes to the IG build)
   - This must be done in concert with Mary.
-16. update appropriate domain index.html to reference properly the new release
-17. Commit all updates back to publications repo as necessary. When no further changes happen, then Mary will filezilla the content over to profiles.ihe.net web site
-18. tag the publications repo 
-19. commit IG project changes to the IG project github repo
-20. tag the project IG repo with this version details -- https://github.com/IHE/publications/wiki/Revision-Management
-21. update the IG project to the next version and back to ci-build, and commit that to github. This prepares the ci-build as different than the release.
-22. commit the changes to ig-registry to your fork and create pull-request to HL7 authorities
+16. update appropriate domain `index.html` to reference properly the new release
+17. Commit all updates back to `publications` repo as necessary. 
+18. When no further changes happen, then Mary will `filezilla` the content over to `profiles.ihe.net` web site
+19. tag the `publications` repo 
+20. commit IG project changes to the IG project github repo
+21. tag the IG project repo with this version details -- https://github.com/IHE/publications/wiki/Revision-Management
+22. update the IG project to the next minor version and back to ci-build, and commit that to github. This prepares the ci-build as different than the release.
+23. commit the changes to `ig-registry` to your fork and create pull-request to HL7 authorities
 
 # history
 This was transcribed from discussion on [zulip chat](https://chat.fhir.org/#narrow/stream/179252-IG-creation/topic/IG.20publication.3A.20registry.20.26.20history)
