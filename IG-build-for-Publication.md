@@ -11,22 +11,22 @@ Given you have an IG named "test-ig", in the XXX IHE domain, and it is at versio
 
 1. make local clones of the **IHE** fhir-ig-history-template https://github.com/IHE/fhir-ig-history-template
   `git clone https://github.com/IHE/fhir-ig-history-template.git`
-1. make **fork** of ig-registry and clone that branch locally
+2. make **fork** of ig-registry and clone that branch locally
   `git clone https://github.com/FHIR/ig-registry.git`
-1. build your IG as normal
+3. build your IG as normal
   `_genonce`
-1. build your IG for publication
+4. build your IG for publication
   `_genonce -publish https://profiles.ihe.net/XXX/test-ig/0.1.0`
-1. prepare a folder as if it was your web site
+5. prepare a folder as if it was your web site
 >   1. First time, this is just a folder that is empty `mkdir www`
 >   1. else, grab everything for your IG as current publications github repo --> https://github.com/IHE/publications
-1. copy-recursively ../fhir-ig-history-template/* www/
-1. prepare your package-list.json and put into the website directory (keep revision controlled in root of your github)
+6. copy-recursively ../fhir-ig-history-template/* www/
+7. prepare your package-list.json and put into the website directory (keep revision controlled in root of your github)
   - it needs to properly identify your release
   - documentation on package-list.json https://confluence.hl7.org/display/FHIR/FHIR+IG+PackageList+doco
   - copy package-list.json www
     - overwrite the package-list.json that exists 
-1. create publish.ini; (keep revision controlled in root of your github)
+8. create publish.ini; (keep revision controlled in root of your github)
 ```
   [website]
   style=fhir.layout
@@ -40,23 +40,28 @@ Given you have an IG named "test-ig", in the XXX IHE domain, and it is at versio
   publication=publication-feed.xml
 ```
   - copy publish.ini www
-1. copy your build output to the website directory, overwriting
+9. copy your build output to the website directory, overwriting
   - copy-recursively output/* www/
-1. make a directory for this version and copy the output there too
+10. make a directory for this version and copy the output there too
   - mkdir www/0.1.0
   - copy-recursively output/* www/0.1.0/
-1. do some more publisher magic
+11. do some more publisher magic
   - java -jar input-cache/publisher.jar -publish-update -folder www -registry ../ig-registry/fhir-ig-list.json
   - confirm the build found your IG
   - "Y" to continue
   - make sure it succeeded. (note there is a known IOException in the dist-hist)
-1. copy the whole www website into the proper place in the `publications` repo for the profiles.ihe.net --> the Publications repo https://github.com/IHE/publications
-1. add your version specific sub-folder to the `robots.txt` at the root of profiles.ihe.net. This prevents searches (e.g., google) from recommending anything other than formal publication folder. --> https://github.com/IHE/publications
-1. follow the publications process for quality checks and publication. (Any quality check failures, likely require changes to the IG build)
-1. update appropriate domain index.html to reference properly the new release
-1. commit IG project changes to the IG project github repo
-1. tag the project IG repo with this version details -- https://github.com/IHE/publications/wiki/Revision-Management
-1. commit the changes to ig-registry to your fork and create pull-request to HL7 authorities
+12. copy the whole www website into the proper place in the `publications` repo for the profiles.ihe.net --> the Publications repo https://github.com/IHE/publications
+13. add your version specific sub-folder to the `robots.txt` at the root of profiles.ihe.net. This prevents searches (e.g., google) from recommending anything other than formal publication folder. --> https://github.com/IHE/publications
+14. add to the fhir/package-feed.xml the \<item\> from your www folder. This enables simplifier IG registry to detect your new IG content.
+15. follow the publications process for quality checks and publication. (Any quality check failures, likely require changes to the IG build)
+  - This must be done in concert with Mary.
+16. update appropriate domain index.html to reference properly the new release
+17. Commit all updates back to publications repo as necessary. When no further changes happen, then Mary will filezilla the content over to profiles.ihe.net web site
+18. tag the publications repo 
+19. commit IG project changes to the IG project github repo
+20. tag the project IG repo with this version details -- https://github.com/IHE/publications/wiki/Revision-Management
+21. update the IG project to the next version and back to ci-build, and commit that to github. This prepares the ci-build as different than the release.
+22. commit the changes to ig-registry to your fork and create pull-request to HL7 authorities
 
 # history
 This was transcribed from discussion on [zulip chat](https://chat.fhir.org/#narrow/stream/179252-IG-creation/topic/IG.20publication.3A.20registry.20.26.20history)
