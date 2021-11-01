@@ -12,17 +12,27 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 1. make local clone of the target github repo (e.g. test-ig)
   if you already have a clone, make sure it is up-to-date (git pull)
 2. make local clones of the **IHE** fhir-ig-history-template https://github.com/IHE/fhir-ig-history-template
-  `git clone https://github.com/IHE/fhir-ig-history-template.git`
+```
+  git clone https://github.com/IHE/fhir-ig-history-template.git
+```
   if you already have a clone, make sure it is up-to-date (git pull)
 3. make **fork** of ig-registry and clone that branch locally
-  `git clone https://github.com/FHIR/ig-registry.git`
+```
+  git clone https://github.com/FHIR/ig-registry.git
+```
   if you already have a clone, make sure it is up-to-date (git pull)
 4. update the publisher in your target IG clone. using _updatePublisher and answering "y"
-  `_updatePublisher` 
+```
+  _updatePublisher
+```
 5. build your target IG as normal (make sure the version and releaseLabel are correct - sushi-config.yaml)
-  `_genonce`
+```
+  _genonce
+```
 6. build your IG for publication
-  `_genonce -publish https://profiles.ihe.net/XXX/test-ig/0.1.0`
+```
+  _genonce -publish https://profiles.ihe.net/XXX/test-ig/0.1.0
+```
 7. prepare a folder as if it was your web site
 >   1. First time, this is just a folder that is empty `mkdir www`
 >   1. else, grab everything for your IG as current publications github repo --> https://github.com/IHE/publications
@@ -52,7 +62,9 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   - mkdir www/0.1.0
   - copy-recursively output/* www/0.1.0/
 13. do some more publisher magic
-  - `java -jar input-cache/publisher.jar -publish-update -folder www -registry ../ig-registry/fhir-ig-list.json`
+```
+  java -jar input-cache/publisher.jar -publish-update -folder www -registry ../ig-registry/fhir-ig-list.json
+```
   - confirm the build found your IG
   - "Y" to continue
   - make sure it succeeded. (note there is a known IOException in the dist-hist)
