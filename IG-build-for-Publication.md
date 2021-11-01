@@ -19,7 +19,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   if you already have a clone, make sure it is up-to-date (git pull)
 4. update the publisher in your target IG clone. using _updatePublisher and answering "y"
   `_updatePublisher` 
-5. build your target IG as normal
+5. build your target IG as normal (make sure the version and releaseLabel are correct - sushi-config.yaml)
   `_genonce`
 6. build your IG for publication
   `_genonce -publish https://profiles.ihe.net/XXX/test-ig/0.1.0`
@@ -38,7 +38,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   style=fhir.layout
   server=apache
   url=https://profiles.ihe.net/XXX/test-ig
-  org=Testing
+  org=IHE
   no-registry=1
 
   [feeds]
@@ -52,7 +52,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   - mkdir www/0.1.0
   - copy-recursively output/* www/0.1.0/
 13. do some more publisher magic
-  - java -jar input-cache/publisher.jar -publish-update -folder www -registry ../ig-registry/fhir-ig-list.json
+  - `java -jar input-cache/publisher.jar -publish-update -folder www -registry ../ig-registry/fhir-ig-list.json`
   - confirm the build found your IG
   - "Y" to continue
   - make sure it succeeded. (note there is a known IOException in the dist-hist)
