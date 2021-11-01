@@ -10,19 +10,19 @@ Here is pseudo-code (shell code) for what seems to work
 Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at version "0.1.0"
 
 1. make local clone of the target github repo (e.g. test-ig)
-  if you already have a clone, make sure it is up-to-date (git pull)
+  * if you already have a clone, make sure it is up-to-date (git pull)
 
 2. make local clones of the **IHE** fhir-ig-history-template https://github.com/IHE/fhir-ig-history-template
 ```
   git clone https://github.com/IHE/fhir-ig-history-template.git
 ```
-  if you already have a clone, make sure it is up-to-date (git pull)
+  * if you already have a clone, make sure it is up-to-date (git pull)
 
 3. make **fork** of ig-registry and clone that branch locally
 ```
   git clone https://github.com/FHIR/ig-registry.git
 ```
-  if you already have a clone, make sure it is up-to-date (git pull)
+  * if you already have a clone, make sure it is up-to-date (git pull)
 
 4. update the publisher in your target IG clone. using _updatePublisher and answering "y"
 ```
