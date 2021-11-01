@@ -10,21 +10,19 @@ Here is pseudo-code (shell code) for what seems to work
 Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at version "0.1.0"
 
 1. make local clone of the target github repo (e.g. test-ig)
-    * if you already have a clone, make sure it is up-to-date (git pull)
+  * if you already have a clone, make sure it is up-to-date (git pull)
 
 2. make local clones of the **IHE** fhir-ig-history-template https://github.com/IHE/fhir-ig-history-template
 ```
   git clone https://github.com/IHE/fhir-ig-history-template.git
 ```
-
-    * if you already have a clone, make sure it is up-to-date (git pull)
+  * if you already have a clone, make sure it is up-to-date (git pull)
 
 3. make **fork** of ig-registry and clone that branch locally
 ```
   git clone https://github.com/FHIR/ig-registry.git
 ```
-
-    * if you already have a clone, make sure it is up-to-date (git pull)
+  * if you already have a clone, make sure it is up-to-date (git pull)
 
 4. update the publisher in your target IG clone. using _updatePublisher and answering "y"
 ```
@@ -32,7 +30,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 ```
 
 5. build your target IG as normal 
-    * make sure the version and releaseLabel are correct - sushi-config.yaml
+  * make sure the version and releaseLabel are correct - sushi-config.yaml
 ```
   _genonce
 ```
@@ -49,10 +47,10 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 8. copy-recursively ../fhir-ig-history-template/* www/
 
 9. prepare your package-list.json and put into the website directory (keep revision controlled in root of your github)
-    - it needs to properly identify your release
-    - documentation on package-list.json https://confluence.hl7.org/display/FHIR/FHIR+IG+PackageList+doco
-    - copy package-list.json www
-      - overwrite the package-list.json that exists 
+  - it needs to properly identify your release
+  - documentation on package-list.json https://confluence.hl7.org/display/FHIR/FHIR+IG+PackageList+doco
+  - copy package-list.json www
+  - overwrite the package-list.json that exists 
 
 10. create publish.ini; (keep revision controlled in root of your github)
 ```
@@ -67,22 +65,22 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   package=package-feed.xml
   publication=publication-feed.xml
 ```
-    - copy publish.ini www
+  - copy publish.ini www
 
 11. copy your build output to the website directory, overwriting
-    - copy-recursively output/* www/
+  - copy-recursively output/* www/
 
 12. make a directory for this version and copy the output there too
-    - mkdir www/0.1.0
-    - copy-recursively output/* www/0.1.0/
+  - mkdir www/0.1.0
+  - copy-recursively output/* www/0.1.0/
 
 13. do some more publisher magic
 ```
   java -jar input-cache/publisher.jar -publish-update -folder www -registry ../ig-registry/fhir-ig-list.json
 ```
-    - confirm the build found your IG
-    - "Y" to continue
-    - make sure it succeeded. (note there is a known IOException in the dist-hist)
+  - confirm the build found your IG
+  - "Y" to continue
+  - make sure it succeeded. (note there is a known IOException in the dist-hist)
 
 14. copy the whole www website into the proper place in the `publications` repo for the profiles.ihe.net --> the Publications repo https://github.com/IHE/publications
 
@@ -91,7 +89,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 16. add to the `fhir/package-feed.xml` the `\<item\>` from your `www/package-feed.xml` (the IG build creates this package-feed.xml). This enables simplifier IG registry to detect your new IG content.
 
 17. follow the publications process for quality checks and publication. (Any quality check failures, likely require changes to the IG build)
-    - This must be done in concert with Mary.
+  - This must be done in concert with Mary.
 
 18. update appropriate domain `index.html` to reference properly the new release
 
