@@ -16,12 +16,14 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 ```
   git clone https://github.com/IHE/fhir-ig-history-template.git
 ```
+
     * if you already have a clone, make sure it is up-to-date (git pull)
 
 3. make **fork** of ig-registry and clone that branch locally
 ```
   git clone https://github.com/FHIR/ig-registry.git
 ```
+
     * if you already have a clone, make sure it is up-to-date (git pull)
 
 4. update the publisher in your target IG clone. using _updatePublisher and answering "y"
