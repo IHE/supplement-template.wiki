@@ -20,13 +20,14 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 
 3. make **fork** of ig-registry and clone that branch locally
 ```
-  git clone https://github.com/FHIR/ig-registry.git
+  $ git clone https://github.com/FHIR/ig-registry.git
 ```
   * if you already have a clone, make sure it is up-to-date (git pull)
 
-4. update the publisher in your target IG clone. using _updatePublisher and answering "y"
+4. update the publisher tooling in your target IG clone. Both Sushi and Publisher need to be up-to-date. Update sushi using npm install as shown below. Update the publisher using _updatePublisher and answering "y" (second question you can answer "n")
 ```
-  _updatePublisher
+  $ npm install -g fsh-sushi
+  $ _updatePublisher
 ```
 
 5. build your target IG as normal 
