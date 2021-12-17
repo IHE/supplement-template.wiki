@@ -1,7 +1,7 @@
 # Getting Started
 
 This article explains how to use the IG builder to publish IHE-Profiles (supplements). Organization of this article
-- general [Overall Organization}(#overall-organization) that simply explains IHE supplement and technical framework layout; and how those concepts map into an IG published implementation guide.
+- general [Overall Organization](#overall-organization) that simply explains IHE supplement and technical framework layout; and how those concepts map into an IG published implementation guide.
 - Step by step [instructions to authors](#step-by-step)
 - External references [for authors](#external-guidance-to-authors)
 
@@ -44,7 +44,7 @@ References to these artifacts is encouraged in the other portions of the Impleme
 ## Volume 6: Test Plan
 The Test Plan should be defined for all Implementation Guides. It must minimally define the overall intended plan for testing. This plan may define scenarios using ExampleScenario or Cucumber. This plan should be broken down into unit tests (usually leveraging StructureDefinition validation), and Integration tests (which test a set of steps among multiple actors). 
 
-# Mapping structure to IG
+## Mapping structure to IG
 
 TODO fill in mapping of the above concepts to the supplement template recommended menu and file structure
 
@@ -58,19 +58,27 @@ This repository holds the IHE supplement template equivilant for use with the IG
   - The result is that every time you checkin updates to github the Implementation Guide build will be started on the hl7 build machine.
   - To track the success of these builds you must follow the FHIR chat committers-notificaiton stream https://chat.fhir.org/#narrow/stream/179297-committers.2Fnotification
 2. customize the critical identifiers to your actual domain and profile. Minimally:
-  - sushi-config.yaml -- id, canonical, version, name, description, publisher, and contact
-  - ig.ini -- id path needs to represent your project id (change ihe.domain.profile)
-  - package-list -- package-id
+  - `sushi-config.yaml` -- `id`, `canonical`, `version`, `name`, `description`, `publisher`, and `contact`
+  - `ig.ini` -- id path needs to represent your project id (change `ihe.domain.profile`)
+  - `package-list` -- `package-id`
+  - if you have any doubt, contact John
 3. Once you have customized the identifiers and committed that to your repo. Contact John again
-  - John will setup the webhook to auto-build when you push updates "https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger". 
+  - John will setup the webhook to auto-build when you push updates `https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger`. 
 4. For guidance on the FHIR Conformance resources pattern for IHE 
   - somewhat dated advice see https://wiki.ihe.net/index.php/Guidance_on_writing_Profiles_of_FHIR
   - RECOMMEND to use FSH. FSH might be more easy but has limitations
+  - much of the guidance is built into this supplement, so will be there to start with.
 4. narrative are recommended to be in markdown format but may be in xhtml
   - markdown may be more easy to authors
   - see below for details on how to convert a WORD based supplement
-5. any graphic renderings should have their source archived in the github repository too.
-  - the IG builder supports .plantuml (see example in this project)
+5. any graphic renderings should have their source archived `images-source` folder in the github repository too.
+  - the IG builder supports `.plantuml` (see example in this project)
+6. Header Numbering -- IHE has historically managed the numbering of sections, as all sections would eventually fit within a Volume, and thus need pre-coordinated header numbering. The default for this supplement-template is to use a template that suppresses automatic section numbering, thus expecting the author to follow the long standing header numbering process.
+  - There are times when managed header section numbering is not desireable. This might be for a product that is not going to be integrated into a Volume based technical framework, like a whitepaper or handbook. This might also be Domain specific, as some domains are newer and don't have a legacy of use of the Volume mechanism. 
+  - To use automatic header numbering, simply change the `ig.ini` file to use `"ihe.fhir.template"` 
+7. size of any one html (markdown) is up to the author to control. Too big is considered by some to be a bad thing, but the definition of too big is not clear. 
+  - Volume-1 -- The supplement-template starts with all of Volume-1 in one markdown file. This has seemed to be the best-practice. Breaking up into many is up to the author.
+  - Volume-2, and Volume-3 -- These tend to be best to break up by Transaction or Content definition
   
 ## WORD to IG
 If you have an IHE Profile in supplement form, use the following guidance to convert it to a IG.
