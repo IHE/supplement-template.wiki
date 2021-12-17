@@ -4,6 +4,7 @@ This article explains how to use the IG builder to publish IHE-Profiles (supplem
 - general [Overall Organization](#overall-organization) that simply explains IHE supplement and technical framework layout; and how those concepts map into an IG published implementation guide.
 - Step by step [instructions to authors](#step-by-step)
 - External references [for authors](#external-guidance-to-authors)
+- There is an open help meeting every other Monday at 10am central. The invite is sent to all committees, so you should have it. If not, let John know.
 
 This is a collaborative process, so if you see ways to make any part of the process better, please submit an issue, pull-request, or email JohnMoehrke@gmail.com.
 
@@ -60,7 +61,10 @@ This repository holds the IHE supplement template equivilant for use with the IG
 2. customize the critical identifiers to your actual domain and profile. Minimally:
   - `sushi-config.yaml` -- `id`, `canonical`, `version`, `name`, `description`, `publisher`, and `contact`
   - `ig.ini` -- id path needs to represent your project id (change `ihe.domain.profile`)
-  - `package-list` -- `package-id`
+  - should also do these
+    - `package-list` -- `package-id`
+    - `publish.ini` -- `url` to your canonical url
+    - `input\data\features.yml` -- to point at your repo rather than supplement-template
   - if you have any doubt, contact John
 3. Once you have customized the identifiers and committed that to your repo. Contact John again
   - John will setup the webhook to auto-build when you push updates `https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger`. 
@@ -79,6 +83,13 @@ This repository holds the IHE supplement template equivilant for use with the IG
 7. size of any one html (markdown) is up to the author to control. Too big is considered by some to be a bad thing, but the definition of too big is not clear. 
   - Volume-1 -- The supplement-template starts with all of Volume-1 in one markdown file. This has seemed to be the best-practice. Breaking up into many is up to the author.
   - Volume-2, and Volume-3 -- These tend to be best to break up by Transaction or Content definition
+8. Keep an eye on your build error/warning/info/broken numbers. These need to be at zero for publications.
+  - the details can be found in the publication output, in the footer is a "QA Report" link.
+  - Errors must be resolved
+  - Warnings and Info should be resolved. They are indications of quality concerns.
+  - Warnings and Info can be suppressed using the `input/ignoreWarnings.txt`. suppressing should only be done once you have confirmed that you intend that Warning or Info.
+  
+If you have questions, need help with modeling, or can improve these instructions. Please reach out.
   
 ## WORD to IG
 If you have an IHE Profile in supplement form, use the following guidance to convert it to a IG.
