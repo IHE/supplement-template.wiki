@@ -13,7 +13,6 @@
 ## Formal projects developing IG
 * Pharm - Pharm-mma -- https://github.com/IHE/pharm-mma -- Jose Costa Teixeira
 * Pharm - pharm-ader -- https://github.com/IHE/pharm-ader -- Jose Costa Teixeira
-* Device - sdpi-fhir -- https://github.com/IHE/sdpi-fhir -- Todd Cooper
 * PCC - DCP -- https://github.com/IHE/DCP -- Bryn Rhodes
 * PCC - QORE -- https://github.com/IHE/PCC.QORE -- Andrea Fourquet
 * PCC - PCS -- https://github.com/IHE/PCC.PCS -- Andrea Fourquet
@@ -21,6 +20,8 @@
 * PCC - RECON -- https://github.com/IHE/RECON -- Andrea Fourquet
 * RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
 * RAD - IMR - https://github.com/IHE/RAD.IMR -- Kenson Ho (not Elliot Silver.. really, he said so)
+* ITI - MHDS -- https://github.com/IHE/ITI.MHDS -- John Moehrke
+* ITI - mCSD -- https://github.com/IHE/ITI.mCSD -- Luke Dunkin
 * ITI - BasicAudit -- https://github.com/IHE/ITI.BasicAudit -- John Moehrke
 * PaLM - RPC -- https://github.com/IHE/PaLM.RPC -- Alexander Goel
 
@@ -34,7 +35,6 @@
 
 ## Experimental and not IHE endorsed (likely advanced work toward a formal project)
 * ITI - PMIR -- https://github.com/IHE/ITI.PMIR -- John Moehrke
-* ITI - mCSD -- https://github.com/IHE/ITI.mCSD -- Luke Dunkin
 * PCC/ITI - QEDm -- https://github.com/IHE/QEDm -- tbd
 * PCC - ACDC -- https://github.com/IHE/ACDC -- Keith Boone
 
@@ -49,6 +49,7 @@
 * DEV - PCH -- http://github.com/IHE/DEV.PCH.D2C -- stale?
 * DEV - sdpi-iipoc -- http://github.com/IHE/sdpi-iipoc -- stale?
 * DEV - DEV.PCH.D2C -- https://github.com/IHE/DEV.PCH.D2C -- stale?
+* DEV - sdpi-fhir -- https://github.com/IHE/sdpi-fhir -- Todd Cooper
 * QRPH - ADX.COVID -- http://github.com/IHE/QRPH.ADX.COVID19 -- unknown?
 
 ## Committee repos
@@ -58,11 +59,11 @@
 * PCC - http://github.com/IHE/PCC
 * QRPH - http://github.com/IHE/QRPH
 * DEV - http://github.com/IHE/DEV
-* Connectathon - http://github.com/smm-test-repository
+* Connectathon - http://github.com/IHE/smm-test-repository
 * Connectathon - https://github.com/IHE/connectathon-artifacts
 
 ## Pattern repos
 * IG Builder supplement template - https://github.com/IHE/supplement-template -- John Moehrke
-* FHIR IG History template - https://github.com/IHE/fhir-ig-history-template -- Jose Costa Teixeira
-* FHIR IG template - https://github.com/IHE/ihe-ig-template  -- Jose Costa Teixeira
+* FHIR IG History template - https://github.com/IHE/fhir-ig-history-template -- Jose Costa Teixeira / John Moehrke
+* FHIR IG template - https://github.com/IHE/ihe-ig-template  -- Jose Costa Teixeira / John Moehrke
 * future IG supplement template -- https://github.com/IHE/ihe-model-ig -- Jose Costa Teixeira
