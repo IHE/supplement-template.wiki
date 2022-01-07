@@ -45,7 +45,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 >   1. First time, this is just a folder that is empty `mkdir www`
 >   1. else, grab everything for your IG as current publications github repo --> https://github.com/IHE/publications
 
-8. copy-recursively ../fhir-ig-history-template/* www/
+8. copy-recursively the **IHE** ../fhir-ig-history-template/* www/
 
 9. prepare your package-list.json and put into the website directory (keep revision controlled in root of your github)
   - it needs to properly identify your release
