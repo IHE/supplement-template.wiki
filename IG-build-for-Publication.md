@@ -24,7 +24,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 ```
   * if you already have a clone, make sure it is up-to-date (git pull)
 
-4. update the publisher tooling in your target IG clone. Both Sushi and Publisher need to be up-to-date. Update sushi using npm install as shown below. Update the publisher using _updatePublisher and answering "y" (second question you can answer "n")
+4. update the publisher tooling in your target IG clone. Both Sushi and Publisher need to be up-to-date. Update sushi using npm install as shown below. Update the publisher using _updatePublisher and answering "y" (second question you should also answer "y")
 ```
   $ npm install -g fsh-sushi
   $ _updatePublisher
@@ -45,15 +45,16 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 >   1. First time, this is just a folder that is empty `mkdir www`
 >   1. else, grab everything for your IG as current publications github repo --> https://github.com/IHE/publications
 
-8. copy-recursively the **IHE** ../fhir-ig-history-template/* www/
+8. copy-recursively the contents of the clone from #2 above **IHE** ../fhir-ig-history-template/* www/
+  - don't copy the README.md
 
-9. prepare your package-list.json and put into the website directory (keep revision controlled in root of your github)
+9. prepare your package-list.json and put into the website directory (keep this file revision controlled in root of your github)
   - it needs to properly identify your release
   - documentation on package-list.json https://confluence.hl7.org/display/FHIR/FHIR+IG+PackageList+doco
   - copy package-list.json www
   - overwrite the package-list.json that exists 
 
-10. create publish.ini; (keep revision controlled in root of your github)
+10. create publish.ini; (keep this file revision controlled in root of your github)
 ```
   [website]
   style=fhir.layout
