@@ -46,7 +46,6 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 >   1. else, grab everything for your IG as current publications github repo --> https://github.com/IHE/publications
 
 8. copy-recursively the contents of the clone from #2 above **IHE** ../fhir-ig-history-template/* www/
-  - don't copy the README.md
 
 9. prepare your package-list.json and put into the website directory (keep this file revision controlled in root of your github)
   - it needs to properly identify your release
