@@ -3,12 +3,16 @@
 * ITI - [MHD](https://github.com/IHE/ITI.MHD) -- John Moehrke
 * ITI - [PIXm](https://github.com/IHE/ITI.PIXm) -- John Moehrke
 * ITI - [PDQm](https://github.com/IHE/ITI.PDQm) -- Dave Pyke
+* ITI - [MHDS](https://github.com/IHE/ITI.MHDS) -- John Moehrke
+* ITI - [mCSD](https://github.com/IHE/ITI.mCSD) -- Luke Dunkin
 
 ### Formal published non-IG html
 * ALL - [staging GitHub Repo for profiles.ihe.net](https://github.com/ITI/publications)
 * ITI - [mCSD-Whitepaper](https://github.com/IHE/mCSD-Whitepaper) -- Luke Dunkin
 * ITI - [IUA](https://github.com/IHE/ITI.IUA) 
 * ITI - [HIE Whitepaper](https://github.com/IHE/HIE-Whitepaper)
+* ITI - [Metadata Handbook](http://github.com/IHE/IHE-MetadataHandbook)
+* PCC - [Web Front Doors](http://github.com/IHE/PCC-web)
 
 ## Formal projects developing IG
 * Pharm - Pharm-mma -- https://github.com/IHE/pharm-mma -- Jose Costa Teixeira
@@ -20,8 +24,6 @@
 * PCC - RECON -- https://github.com/IHE/RECON -- Andrea Fourquet
 * RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
 * RAD - IMR - https://github.com/IHE/RAD.IMR -- Kenson Ho (not Elliot Silver.. really, he said so)
-* ITI - MHDS -- https://github.com/IHE/ITI.MHDS -- John Moehrke
-* ITI - mCSD -- https://github.com/IHE/ITI.mCSD -- Luke Dunkin
 * ITI - BasicAudit -- https://github.com/IHE/ITI.BasicAudit -- John Moehrke
 * PaLM - RPC -- https://github.com/IHE/PaLM.RPC -- Alexander Goel
 
@@ -42,8 +44,6 @@
 * PCC - RECON -- http://github.com/IHE/RECON --- stale?
 * PCC - CDA-DSS -- http://github.com/IHE/CDA-DSS --- stale?
 * PCC - IPS -- http://github.com/IHE/IPS --- stale?
-* PCC - Web Front Doors -- http://github.com/IHE/PCC-web
-* ITI - Metadata Handbook -- http://github.com/IHE/IHE-MetadataHandbook
 * ITI - SNIF -- http://github.com/IHE/SNIF
 * ITI - ITI-Info -- http://github.com/IHE/ITI-Info
 * DEV - PCH -- http://github.com/IHE/DEV.PCH.D2C -- stale?
