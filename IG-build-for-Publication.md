@@ -77,7 +77,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 
 13. do some more publisher magic
 ```
-  java -jar input-cache/publisher.jar -publish-update -folder www -registry ../ig-registry/fhir-ig-list.json
+  java -jar input-cache/publisher.jar -go-publish -folder www -registry ../ig-registry/fhir-ig-list.json
 ```
   - confirm the build found your IG
   - "Y" to continue
