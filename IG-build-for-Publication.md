@@ -77,7 +77,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 
 13. do some more publisher magic
 ```
-  java -jar input-cache/publisher.jar -go-publish -folder www -registry ../ig-registry/fhir-ig-list.json
+  java -jar input-cache/publisher.jar -publish-update -folder www -registry ../ig-registry/fhir-ig-list.json
 ```
   - confirm the build found your IG
   - "Y" to continue
@@ -112,3 +112,5 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 This was transcribed from discussion on [zulip chat](https://chat.fhir.org/#narrow/stream/179252-IG-creation/topic/IG.20publication.3A.20registry.20.26.20history)
 
 Alternate script https://confluence.hl7.org/pages/viewpage.action?pageId=104580055
+
+TODO: Grahame would prefer we use -go-publish, but I can't get that working 
