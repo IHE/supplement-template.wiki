@@ -72,18 +72,19 @@ This repository holds the IHE supplement template equivilant for use with the IG
   - somewhat dated advice see https://wiki.ihe.net/index.php/Guidance_on_writing_Profiles_of_FHIR
   - RECOMMEND to use FSH. FSH might be more easy but has limitations
   - much of the guidance is built into this supplement, so will be there to start with.
-4. narrative are recommended to be in markdown format but may be in xhtml
+  - when a constraint is applied to an element, review the short, definition, and comment to assure that the existing values are appropriate, or override them in your profile.
+5. narrative are recommended to be in markdown format but may be in xhtml
   - markdown may be more easy to authors
   - see below for details on how to convert a WORD based supplement
-5. any graphic renderings should have their source archived `images-source` folder in the github repository too.
+6. any graphic renderings should have their source archived `images-source` folder in the github repository too.
   - the IG builder supports `.plantuml` (see example in this project)
-6. Header Numbering -- IHE has historically managed the numbering of sections, as all sections would eventually fit within a Volume, and thus need pre-coordinated header numbering. The default for this supplement-template is to use a template that suppresses automatic section numbering, thus expecting the author to follow the long standing header numbering process.
+7. Header Numbering -- IHE has historically managed the numbering of sections, as all sections would eventually fit within a Volume, and thus need pre-coordinated header numbering. The default for this supplement-template is to use a template that suppresses automatic section numbering, thus expecting the author to follow the long standing header numbering process.
   - There are times when managed header section numbering is not desireable. This might be for a product that is not going to be integrated into a Volume based technical framework, like a whitepaper or handbook. This might also be Domain specific, as some domains are newer and don't have a legacy of use of the Volume mechanism. 
   - To use automatic header numbering, simply change the `ig.ini` file to use `"ihe.fhir.template"` 
-7. size of any one html (markdown) is up to the author to control. Too big is considered by some to be a bad thing, but the definition of too big is not clear. 
+8. size of any one html (markdown) is up to the author to control. Too big is considered by some to be a bad thing, but the definition of too big is not clear. 
   - Volume-1 -- The supplement-template starts with all of Volume-1 in one markdown file. This has seemed to be the best-practice. Breaking up into many is up to the author.
   - Volume-2, and Volume-3 -- These tend to be best to break up by Transaction or Content definition
-8. Keep an eye on your build error/warning/info/broken numbers. These need to be at zero for publications.
+9. Keep an eye on your build error/warning/info/broken numbers. These need to be at zero for publications.
   - the details can be found in the publication output, in the footer is a "QA Report" link.
   - Errors must be resolved
   - Warnings and Info should be resolved. They are indications of quality concerns.
