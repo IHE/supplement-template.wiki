@@ -106,7 +106,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 
 24. update the IG project to the next minor version and back to ci-build, and commit that to github. This prepares the ci-build as different than the release.
 
-25. commit the changes to `ig-registry` to your fork and create pull-request to HL7 authorities
+25. commit the changes to `ig-registry` to your fork and create pull-request to HL7 authorities. **Note** look for the IGs you are adding, there might be old and now improper entries for original PDF versions.
 
 # history
 This was transcribed from discussion on [zulip chat](https://chat.fhir.org/#narrow/stream/179252-IG-creation/topic/IG.20publication.3A.20registry.20.26.20history)
