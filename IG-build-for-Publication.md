@@ -5,12 +5,13 @@ The formal process that HL7 uses will evolve, and that evolution will likely bre
 
 Here is pseudo-code (shell code) for what seems to work
 
-# For the very first time you are publishing an IG
-
 Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at version "0.1.0"
+
+0. delete fhir build caches in your {user}/.fhir folder. 
 
 1. make local clone of the target github repo (e.g. test-ig)
   * if you already have a clone, make sure it is up-to-date (git pull)
+  * if you previously had built it locally, delete all folders created by builds (input-cache, output, temp, template, fsh-generated)
 
 2. make local clones of the **IHE** fhir-ig-history-template https://github.com/IHE/fhir-ig-history-template
 ```
@@ -18,11 +19,11 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 ```
   * if you already have a clone, make sure it is up-to-date (git pull)
 
-3. make **fork** of ig-registry and clone that branch locally
+3. make **fork** of ig-registry and clone that **fork** locally
 ```
   $ git clone https://github.com/FHIR/ig-registry.git
 ```
-  * if you already have a clone, make sure it is up-to-date (git pull)
+  * if you already have a fork, make sure it is up-to-date in addition to your local clone of that fork.
 
 4. update the publisher tooling in your target IG clone. Both Sushi and Publisher need to be up-to-date. Update sushi using npm install as shown below. Update the publisher using _updatePublisher and answering "y" (second question you should also answer "y")
 ```
@@ -31,7 +32,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 ```
 
 5. build your target IG as normal 
-  * make sure the version and releaseLabel are correct - sushi-config.yaml
+  * make sure the `version` and `releaseLabel` are correct - (i.e., sushi-config.yaml, or the IG .xml if not using sushi)
 ```
   _genonce
 ```
