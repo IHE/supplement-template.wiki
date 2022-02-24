@@ -2,23 +2,24 @@
 * ITI - [FormatCode](https://github.com/IHE/FormatCode) -- John Moehrke
 * ITI - [MHD](https://github.com/IHE/ITI.MHD) -- John Moehrke
 * ITI - [PIXm](https://github.com/IHE/ITI.PIXm) -- John Moehrke
-* ITI - [PDQm](https://github.com/IHE/ITI.PDQm) -- Dave Pyke
+* ITI - [PDQm](https://github.com/IHE/ITI.PDQm) -- Dave Pyke / John Moehrke
 * ITI - [MHDS](https://github.com/IHE/ITI.MHDS) -- John Moehrke
 * ITI - [mCSD](https://github.com/IHE/ITI.mCSD) -- Luke Dunkin
+* ITI - [MHDS](httpsL//github.com/IHE/ITI.MHDS) -- John Moehrke
 
 ### Formal published non-IG html
 * ALL - [staging GitHub Repo for profiles.ihe.net](https://github.com/ITI/publications)
-* ITI - [mCSD-Whitepaper](https://github.com/IHE/mCSD-Whitepaper) -- Luke Dunkin
 * ITI - [IUA](https://github.com/IHE/ITI.IUA) 
 * ITI - [HIE Whitepaper](https://github.com/IHE/HIE-Whitepaper)
 * ITI - [Metadata Handbook](http://github.com/IHE/IHE-MetadataHandbook)
+* ITI - [mCSD Whitepaper](http://github.com/IHE/mCSD-Whitepaper)
 * PCC - [Web Front Doors](http://github.com/IHE/PCC-web)
 
 ## Formal projects developing IG
 * Pharm - Pharm-mma -- https://github.com/IHE/pharm-mma -- Jose Costa Teixeira
 * Pharm - pharm-ader -- https://github.com/IHE/pharm-ader -- Jose Costa Teixeira
+* QRPH - QORE -- https://github.com/IHE/QRPH.QORE -- Andrea Fourquet
 * PCC - DCP -- https://github.com/IHE/DCP -- Bryn Rhodes
-* PCC - QORE -- https://github.com/IHE/PCC.QORE -- Andrea Fourquet
 * PCC - PCS -- https://github.com/IHE/PCC.PCS -- Andrea Fourquet
 * PCC - RIPT -- https://github.com/IHE/PCC.RIPT -- Andrea Fourquet
 * PCC - RECON -- https://github.com/IHE/RECON -- Andrea Fourquet
