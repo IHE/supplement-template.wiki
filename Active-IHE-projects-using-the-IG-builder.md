@@ -5,7 +5,6 @@
 * ITI - [PDQm](https://github.com/IHE/ITI.PDQm) -- Dave Pyke / John Moehrke
 * ITI - [MHDS](https://github.com/IHE/ITI.MHDS) -- John Moehrke
 * ITI - [mCSD](https://github.com/IHE/ITI.mCSD) -- Luke Dunkin
-* ITI - [MHDS](httpsL//github.com/IHE/ITI.MHDS) -- John Moehrke
 * ITI - [BasicAudit](https://github.com/IHE/ITI.BasicAudit) -- John Moehrke
 
 ### Formal published non-IG html
