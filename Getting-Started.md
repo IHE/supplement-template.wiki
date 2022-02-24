@@ -61,6 +61,7 @@ This repository holds the IHE supplement template equivilant for use with the IG
 2. customize the critical identifiers to your actual domain and profile. Minimally:
   - `sushi-config.yaml` -- `id`, `canonical`, `version`, `name`, `description`, `publisher`, and `contact`
   - `ig.ini` -- id path needs to represent your project id (change `ihe.domain.profile`)
+  - `canonical` -- must start with `https://profiles.ihe.net` --- yes it must be `https`, and yes it must be `profiles.ihe.net`. After that the domain folder and your profile folder
   - should also do these
     - `package-list` -- `package-id`
     - `publish.ini` -- `url` to your canonical url
