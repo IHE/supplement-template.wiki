@@ -61,9 +61,10 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   - `sequence` - is the IHE lifecycle milestone, ususally `Public Comment` or `Trial Implementation`
   - `status` - must use a defined code - `ballot`, `trial-use`, `ci-build`. or others (see https://confluence.hl7.org/display/FHIR/FHIR+IG+PackageList+doco)
   - `package-id` - must be the proper package-id
-  - `canonical` - must be the proper canonical
+  - `canonical` - must be the proper canonical (https://profiles.ihe.net ...)
   - `title` - is the title to be shown in the IG registry - Indicate IHE - e.g. "IHE Mobile Access to Health Documents"
   - `introduction` - is the (markdown) introduction to be shown in the IG registry - usually pulled from the front page of the IG 
+  - first entry should mention the continuous build. The path should not be https here)
   
 7. if you have a publish.ini in the project, delete it. This is no longer used with -go-publish
 
