@@ -6,10 +6,11 @@
 # Email discussion group - mostly for administrative discussions and t-con
 * https://groups.google.com/a/ihe.net/forum/?utm_medium=email&utm_source=footer#!forum/ihe-fhir-wg
 * ihe-fhir-wg@ihe.net
-* to add / remove from this distribution list contact (broken email to try to slow down screen scrapers) jdulkowski @ rsna.org and nknox @ rsna.org
+* to add / remove from this distribution list contact (broken email to try to slow down screen scrapers) nknox @ rsna.org
 
 # T-Con
-* Occurs every 2 week(s) on Thursday effective Thursday, May 14, 2020 from 11:00 AM to 12:00 PM, (UTC-05:00) Central Time (US & Canada)
+* Occurs Monthly on the third Friday from 12:00 PM to 1:00 PM, (UTC-05:00) Central Time (US & Canada)
+* https://zoom.us/j/99672787016?pwd=ZHFuMTc2b2gxVkU4RStlTGNmY1dkZz09
 * https://groups.google.com/a/ihe.net/forum/?utm_medium=email&utm_source=footer#!topic/ihe-fhir-wg/0BFJtJ460Qk
 
 # GitHub Repositories
@@ -28,3 +29,6 @@
 
 # Interactions with HL7 IG publisher team
 * zulip chat stream for IG Publisher https://chat.fhir.org/#narrow/stream/179252-IG-creation
+
+# Agenda/Minutes
+* https://github.com/IHE/supplement-template/wiki
