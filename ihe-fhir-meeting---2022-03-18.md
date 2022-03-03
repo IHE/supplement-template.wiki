@@ -10,5 +10,7 @@ IHE-FHIR workgroup [Goals and Objectives](https://github.com/IHE/supplement-temp
 - Discussion - pattern for IG name
   - currently just recommending the name be the canonical with '.' replaced by '_'; and mixed case allowed.
 - HL7 requirement on use of flame. Current template has small fhir flame, this might not be correct. We may need to include graphic with "HL7" too.????
+- discuss latest template changes, and possible future requests IHE would make of the publishing platform
+  - international flag, table on first page, table changes on artifacts.
 - review kanban board - https://github.com/orgs/IHE/projects/3
 - review issues - https://github.com/IHE/supplement-template/issues
