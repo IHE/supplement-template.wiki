@@ -1,7 +1,7 @@
 IHE-FHIR workgroup [Goals and Objectives](https://github.com/IHE/supplement-template/wiki/Goals-and-Objectives-of-committee-managing-IHE-use-of-HL7-IG-publisher)
 - current [projects](https://github.com/IHE/supplement-template/wiki/Active-IHE-projects-using-the-IG-builder)
 - [operating mechanism](https://github.com/IHE/supplement-template/wiki/IHE-FHIR-workgroup-Operating-Mechanisms)
-- Meeting: Monthly on the third Friday
+- Meeting: Monthly on the third Friday - Noon Central Time
   - https://zoom.us/j/99672787016?pwd=ZHFuMTc2b2gxVkU4RStlTGNmY1dkZz09
 
 ### Agenda:
