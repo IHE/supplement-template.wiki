@@ -19,6 +19,7 @@
 * Pharm - Pharm-mma -- https://github.com/IHE/pharm-mma -- Jose Costa Teixeira
 * Pharm - pharm-ader -- https://github.com/IHE/pharm-ader -- Jose Costa Teixeira
 * QRPH - QORE -- https://github.com/IHE/QRPH.QORE -- Andrea Fourquet
+* QRPH - VRDR -- https://github.com/IHE/QRPH.VRDR -- Andrea Fourquet
 * PCC - DCP -- https://github.com/IHE/DCP -- Bryn Rhodes
 * PCC - PCS -- https://github.com/IHE/PCC.PCS -- Andrea Fourquet
 * PCC - RIPT -- https://github.com/IHE/PCC.RIPT -- Andrea Fourquet
