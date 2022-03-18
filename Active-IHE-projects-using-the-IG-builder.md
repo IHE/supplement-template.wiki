@@ -6,7 +6,7 @@
 * ITI - [MHDS](https://github.com/IHE/ITI.MHDS) -- John Moehrke
 * ITI - [mCSD](https://github.com/IHE/ITI.mCSD) -- Luke Dunkin
 * ITI - [BasicAudit](https://github.com/IHE/ITI.BasicAudit) -- John Moehrke
-* RAD - [IMR](https://github.com/IHE/RAD.IMR) -- Kenson Ho 
+* RAD - [IMR](https://github.com/IHE/RAD.IMR) -- Kinson Ho 
 
 ### Formal published non-IG html
 * ALL - [staging GitHub Repo for profiles.ihe.net](https://github.com/ITI/publications)
