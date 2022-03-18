@@ -4,7 +4,7 @@
 * ITI - [PIXm](https://github.com/IHE/ITI.PIXm) -- John Moehrke
 * ITI - [PDQm](https://github.com/IHE/ITI.PDQm) -- Dave Pyke / John Moehrke
 * ITI - [MHDS](https://github.com/IHE/ITI.MHDS) -- John Moehrke
-* ITI - [mCSD](https://github.com/IHE/ITI.mCSD) -- Luke Dunkin
+* ITI - [mCSD](https://github.com/IHE/ITI.mCSD) -- Luke Duncan
 * ITI - [BasicAudit](https://github.com/IHE/ITI.BasicAudit) -- John Moehrke
 * RAD - [IMR](https://github.com/IHE/RAD.IMR) -- Kinson Ho 
 
