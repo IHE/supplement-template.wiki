@@ -57,7 +57,7 @@ This repository holds the IHE supplement template equivilant for use with the IG
   - John will make your repo based on this template
   - John will NOT hook that version into the auto-builder; but will do that as soon as you customize the identifiers (See Step 2)
   - The result is that every time you checkin updates to github the Implementation Guide build will be started on the hl7 build machine.
-  - To track the success of these builds you must follow the FHIR chat committers-notificaiton stream https://chat.fhir.org/#narrow/stream/179297-committers.2Fnotification
+  - To track the success of these builds you must follow the FHIR chat committers-notification stream https://chat.fhir.org/#narrow/stream/179297-committers.2Fnotification
 2. customize the critical identifiers to your actual domain and profile. Minimally:
   - `sushi-config.yaml` -- `id`, `canonical`, `version`, `name`, `description`, `publisher`, and `contact`
   - `ig.ini` -- id path needs to represent your project id (change `ihe.domain.profile`)
