@@ -17,5 +17,7 @@ IHE-FHIR workgroup [Goals and Objectives](https://github.com/IHE/supplement-temp
   - today this is done with repo specific editing of local template
 - License needs to point at IHE license page
   - can we declare the IHE License as CC0, or something defined?
+  - https://github.com/IHE/supplement-template/issues/22
+  - https://github.com/IHE/ihe-ig-template/issues/19
 - review kanban board - https://github.com/orgs/IHE/projects/3
 - review issues - https://github.com/IHE/supplement-template/issues
