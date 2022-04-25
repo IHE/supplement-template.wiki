@@ -27,6 +27,7 @@
 * PCC - RECON -- https://github.com/IHE/RECON -- Andrea Fourquet
 * RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
 * PaLM - RPC -- https://github.com/IHE/PaLM.RPC -- Alexander Goel
+* ITI - Scheduling -- https://github.com/IHE/ITI.Scheduling -- Vassil Peytchev
 
 ## Joint IHE and HL7 projects
 * PCC / HL7 -- SANER -- https://github.com/HL7/fhir-saner -- Keith Boone
