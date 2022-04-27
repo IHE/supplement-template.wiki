@@ -15,6 +15,8 @@
 * ITI - [Metadata Handbook](http://github.com/IHE/IHE-MetadataHandbook)
 * ITI - [mCSD Whitepaper](http://github.com/IHE/mCSD-Whitepaper)
 * PCC - [Web Front Doors](http://github.com/IHE/PCC-web)
+* RAD - now have entry on profiles.ihe.net
+* DEV - now have entry on profiles.ihe.net
 
 ## Formal projects developing IG
 * Pharm - Pharm-mma -- https://github.com/IHE/pharm-mma -- Jose Costa Teixeira
