@@ -71,11 +71,11 @@ This repository holds the IHE supplement template equivilant for use with the IG
   - John will setup the webhook to auto-build when you push updates `https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger`. 
 4. For guidance on the FHIR Conformance resources pattern for IHE 
   - somewhat dated advice see https://wiki.ihe.net/index.php/Guidance_on_writing_Profiles_of_FHIR
-  - RECOMMEND to use FSH. FSH might be more easy but has limitations
+  - RECOMMEND to use FSH. FSH might be easier but has limitations
   - much of the guidance is built into this supplement, so will be there to start with.
   - when a constraint is applied to an element, review the short, definition, and comment to assure that the existing values are appropriate, or override them in your profile.
 5. narrative are recommended to be in markdown format but may be in xhtml
-  - markdown may be more easy to authors
+  - markdown may be easier for authors
   - see below for details on how to convert a WORD based supplement
 6. any graphic renderings should have their source archived `images-source` folder in the github repository too.
   - the IG builder supports `.plantuml` (see example in this project)
