@@ -65,7 +65,8 @@ This repository holds the IHE supplement template equivilant for use with the IG
   - should also do these
     - `package-list` -- `package-id`
     - `publish.ini` -- `url` to your canonical url
-    - `input\data\features.yml` -- to point at your repo rather than supplement-template
+    - `input/data/features.yml` -- to point at your repo rather than supplement-template
+    - `ihe-template-no-numbers/package/include/_append.fragment-header.html` to pick the committee icon (e.g. `ITI.png`, `PCC.png`, etc) where the png comes from the supplement-template
   - if you have any doubt, contact John
 3. Once you have customized the identifiers and committed that to your repo. Contact John again
   - John will setup the webhook to auto-build when you push updates `https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger`. 
