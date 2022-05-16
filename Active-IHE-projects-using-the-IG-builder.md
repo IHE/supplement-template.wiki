@@ -6,6 +6,7 @@
 * ITI - [MHDS](https://github.com/IHE/ITI.MHDS) -- John Moehrke
 * ITI - [mCSD](https://github.com/IHE/ITI.mCSD) -- Luke Duncan
 * ITI - [BasicAudit](https://github.com/IHE/ITI.BasicAudit) -- John Moehrke
+* ITI - [PMIR](https://github.com/IHE/ITI.PMIR) -- Luke Duncan
 * RAD - [IMR](https://github.com/IHE/RAD.IMR) -- Kinson Ho 
 
 ### Formal published non-IG html
@@ -40,7 +41,6 @@
 * Pharm - Pharmacy supply -- https://github.com/IHE/pharm-supply -- Jose Costa Teixeira
 
 ## Experimental and not IHE endorsed (likely advanced work toward a formal project)
-* ITI - PMIR -- https://github.com/IHE/ITI.PMIR -- John Moehrke
 * PCC/ITI - QEDm -- https://github.com/IHE/QEDm -- tbd
 * PCC - ACDC -- https://github.com/IHE/ACDC -- Keith Boone
 
