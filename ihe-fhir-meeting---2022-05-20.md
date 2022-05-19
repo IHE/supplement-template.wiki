@@ -6,16 +6,18 @@ IHE-FHIR workgroup [Goals and Objectives](https://github.com/IHE/supplement-temp
 - kanban board - https://github.com/orgs/IHE/projects/3
 
 ### Agenda:
-- can we get no-numbers supported as a IG build parameter, rather than a replicated template or standard second IHE template? 
+- License needs to point at IHE license page
+  - Issue [#22](https://github.com/IHE/supplement-template/issues/22)
+  - need agreement from IHE -- ACTION @ccarr
+  - can we declare the IHE License as CC0, CC-BY, CC-BY-SA, or something defined?- can we get no-numbers supported as a IG build parameter, rather than a replicated template or standard second IHE template? 
   - Issue [#16](https://github.com/IHE/supplement-template/issues/16)
   - today the no-numbers is carried along with each project that uses it, making it hard to change in mass.
 - can we get domain graphic into ihe template, triggered off of something (ITI, PCC, QRPH, PaLM, RAD, etc)
-  - Issue [#22](https://github.com/IHE/supplement-template/issues/22)
+  - Issue [#28](https://github.com/IHE/supplement-template/issues/28)
   - today this is done with repo specific editing of local template
 - License needs to point at IHE license page
-  - Issue [#28](https://github.com/IHE/supplement-template/issues/28)
-  - need agreement from IHE
+  - Issue [#22](https://github.com/IHE/supplement-template/issues/22)
+  - need agreement from IHE -- ACTION @ccarr
   - can we declare the IHE License as CC0, CC-BY, CC-BY-SA, or something defined?
-  - Issue https://github.com/IHE/supplement-template/issues/22
-  - https://github.com/IHE/ihe-ig-template/issues/19
+
 
