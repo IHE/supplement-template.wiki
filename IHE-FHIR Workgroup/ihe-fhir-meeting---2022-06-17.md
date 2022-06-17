@@ -17,5 +17,5 @@ IHE-FHIR workgroup [Goals and Objectives](https://github.com/IHE/supplement-temp
   - Issue [#28](https://github.com/IHE/supplement-template/issues/28)
   - today this is done with repo specific editing of local template
 - other business
-
+  - Note that MustSupport is under consideration for major change - https://confluence.hl7.org/display/FHIR/Must+Support+replacement+proposal
 
