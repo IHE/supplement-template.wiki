@@ -8,6 +8,7 @@
 * ITI - [BasicAudit](https://github.com/IHE/ITI.BasicAudit) -- John Moehrke
 * ITI - [PMIR](https://github.com/IHE/ITI.PMIR) -- Luke Duncan
 * RAD - [IMR](https://github.com/IHE/RAD.IMR) -- Kinson Ho 
+* ITI - [SVCM](https://github.com/IHE/ITI.SVCM) -- Luke Duncan
 
 ### Formal published non-IG html
 * ALL - [staging GitHub Repo for profiles.ihe.net](https://github.com/ITI/publications)
@@ -18,6 +19,7 @@
 * PCC - [Web Front Doors](http://github.com/IHE/PCC-web)
 * RAD - now have entry on profiles.ihe.net
 * DEV - now have entry on profiles.ihe.net
+* ITI - [SeR](https://github.com/IHE/ITI.SeR)
 
 ## Formal projects developing IG
 * Pharm - Pharm-mma -- https://github.com/IHE/pharm-mma -- Jose Costa Teixeira
@@ -31,6 +33,7 @@
 * RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
 * PaLM - RPC -- https://github.com/IHE/PaLM.RPC -- Alexander Goel
 * ITI - Scheduling -- https://github.com/IHE/ITI.Scheduling -- Vassil Peytchev
+* Connectathon - Test.Asbestos -- https://github.com/IHE/Test.Asbestos -- Sunil
 
 ## Joint IHE and HL7 projects
 * PCC / HL7 -- SANER -- https://github.com/HL7/fhir-saner -- Keith Boone
@@ -53,6 +56,7 @@
 * DEV - PCH -- http://github.com/IHE/DEV.PCH.D2C -- stale?
 * DEV - sdpi-fhir -- https://github.com/IHE/sdpi-fhir -- Todd Cooper
 * QRPH - ADX.COVID -- http://github.com/IHE/QRPH.ADX.COVID19 -- unknown?
+* ITI - WTF -- https://github.com/IHE/ITI.WTF -- Joe Lamy
 
 ## Committee repos
 * all - FHIR -- http://github.com/IHE/FHIR
