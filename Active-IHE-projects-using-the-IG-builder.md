@@ -53,7 +53,6 @@
 * PCC - IPS -- http://github.com/IHE/IPS --- stale?
 * ITI - SNIF -- http://github.com/IHE/SNIF
 * ITI - ITI-Info -- http://github.com/IHE/ITI-Info
-* DEV - PCH -- http://github.com/IHE/DEV.PCH.D2C -- stale?
 * DEV - sdpi-fhir -- https://github.com/IHE/sdpi-fhir -- Todd Cooper
 * QRPH - ADX.COVID -- http://github.com/IHE/QRPH.ADX.COVID19 -- unknown?
 * ITI - WTF -- https://github.com/IHE/ITI.WTF -- Joe Lamy
