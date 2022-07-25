@@ -83,6 +83,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 10. make a local clone of the **IHE** publications repository https://github.com/IHE/publications
   - this is the staging and revision control for the https://profiles.ihe.net
   - if you previously had a clone, make sure it is fully updated
+  - you might need to create an empty ig-build-zips folder if one does not exist.
 
 11. Create a local branch on the `publications` local clone repository
   - this helps with managing failures during the build, as you will need to revert to previous if anything goes wrong in the next step.
@@ -93,7 +94,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   - TWO use-cases
     - milestone -- when you want this new release to go into the profiles.ihe.net project and version folders
 	  - usually used for formal releases
-	- not milestone -- when you want the new versino to go only into the version folder
+	- not milestone -- when you want the new version to go only into the version folder
 	  - usually for public-comments or temporary release for an event like connectathon
 	- thus usually using `-milestone` parameter shown below. but if not doing a milestone, then omit the `-milestone` parameter
   - execute this from the project folder -- i.e. why `-source .`
