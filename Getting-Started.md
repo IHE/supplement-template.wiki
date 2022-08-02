@@ -69,7 +69,7 @@ This repository holds the IHE supplement template equivilant for use with the IG
     - `ihe-template-no-numbers/package/include/_append.fragment-header.html` to pick the committee icon (e.g. `ITI.png`, `PCC.png`, etc) where the png comes from the supplement-template
   - if you have any doubt, contact John
 3. Once you have customized the identifiers and committed that to your repo. Contact John again
-  - John will setup the webhook to auto-build when you push updates `https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger`. 
+  - John will setup the webhook to auto-build when you push updates with payload URL = `https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger`, and json content-type encoding. 
 4. For guidance on the FHIR Conformance resources pattern for IHE 
   - somewhat dated advice see https://wiki.ihe.net/index.php/Guidance_on_writing_Profiles_of_FHIR
   - RECOMMEND to use FSH. FSH might be easier but has limitations
