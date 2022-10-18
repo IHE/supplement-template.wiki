@@ -33,15 +33,16 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 	* where Domain is often the uppercase acronym for the domain (e.g. ITI, PCC, RAD)
 	* where Project is often the uppercase acronym for the project (e.g. ATNA, mCSD, PDQm, MHD)
   * the `name` is usually the id with '_' replacing the '.', and using mixed case.
-  * the `releaseLabel` will need to be `ballot`
-    * after publication the releaseLabel should be set back to `ci-build`
+  * the `releaseLabel` 
+    * public-comment will need to be `ballot`
+    * trial-implementation will be `Trial-Implementation`
+    * Continuous Integration build is `ci-build`
   * the `date` should be the date you intend to be formal publication date (leave date unspecified and it will be the date you build the publication)
     * after publication the date should be set back to not specified
   * the `version` may be in semver format
     * note that any version with a '-' in it will not be recognized as a formal release.
 	* the postfix is typically used to indicate releases leading up to the version specified
 	  * so `1.1.1-comment` is read as the public-comment release that will eventually become 1.1.1. 
-	* note that IG publisher 1.1.111 had a bug with semver.
     * after publication the version should be incremented at the patch level and postfixed with `-current`	 
 
 5. build your target IG as normal (past procedures would have also used the `-publish`, this is not needed now)
