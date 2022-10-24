@@ -9,6 +9,7 @@ Here is pseudo-code (shell code) for what seems to work
 Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at version "0.1.0"
 
 1. delete fhir build caches in your {user}/.fhir folder. 
+  * might need to clean out the %TEMP% and %TMP%
 
 2. make local clone of the target github repo (e.g. test-ig)
   * if you already have a clone, make sure it is up-to-date (git pull)
@@ -59,19 +60,19 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   - if publishing a non-milestone it is okay for multiple to be identified as current
   - if this is a conversion of a formerly published PDF, then that last PDF version can be mentioned as the oldest history entry. The `path` should be to the version specific PDF (that with the date and version in the name of the PDF) 
   - the `category` element should use one of the categories found in the IG registry, but can use something new.
-  - `sequence` - is the IHE lifecycle milestone, ususally `Public Comment` or `Trial Implementation`
+  - `sequence` - is the IHE lifecycle milestone, usually `Public Comment` or `Trial Implementation`
   - `status` - must use a defined code - `ballot`, `trial-use`, `ci-build`. or others (see https://confluence.hl7.org/display/FHIR/FHIR+IG+PackageList+doco)
   - `package-id` - must be the proper package-id
   - `canonical` - must be the proper canonical (https://profiles.ihe.net ...)
   - `title` - is the title to be shown in the IG registry - Indicate IHE - e.g. "IHE Mobile Access to Health Documents"
   - `introduction` - is the (markdown) introduction to be shown in the IG registry - usually pulled from the front page of the IG 
-  - first entry should mention the continuous build. The path should not be https here)
+  - first entry should mention the continuous build. The path on build.fhir.org should not be https.
   
 7. if you have a publish.ini in the project, delete it. This is no longer used with -go-publish
 
-8. make local clones of the **IHE** fhir-ig-history-template https://github.com/IHE/fhir-ig-history-template
+8. make local clones of the **HL7** fhir-ig-history-template https://github.com/HL7/fhir-ig-history-template
 ```
-  git clone https://github.com/IHE/fhir-ig-history-template.git
+  git clone https://github.com/HL7/fhir-ig-history-template.git
 ```
   * if you already have a clone, make sure it is up-to-date (git pull)
 
@@ -102,12 +103,12 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   - the paths you give to the publisher need to be full paths. It does not support relative paths (e.g. can't say '..\ig-registry') *This is a bug that might eventually be fixed.*
   - example below shows using full paths to the four repos mentioned above. adjust as you might need.
 ```
-  java -jar input-cache\publisher.jar -go-publish -source . -destination C:\Users\john.moehrke\Git\publications -registry C:\Users\john.moehrke\Git\ig-registry\fhir-ig-list.json -history C:\Users\john.moehrke\Git\ihe-ig-history-template -milestone
+  java -jar input-cache\publisher.jar -go-publish -source . -destination C:\Users\john.moehrke\Git\publications -registry C:\Users\john.moehrke\Git\ig-registry\fhir-ig-list.json -history C:\Users\john.moehrke\Git\fhir-ig-history-template -milestone
 ```
   - make sure it succeeded. 
   - make sure it updated the destination project folder as expected (root and version folders)
   - make sure it updated the destination fhir\package-feed.xml
-  - make sure it updated the destinatino fhir\publication-feed.xml
+  - make sure it updated the destination fhir\publication-feed.xml
 
 ** If any error happened... you will need to revert completely the publications repo, and delete the version folder where new files were added **  
 
@@ -132,7 +133,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 
 21. tag the IG project repo with this version details -- https://github.com/IHE/publications/wiki/Revision-Management
 
-22. update the IG project to the next minor version and back to ci-build, and commit that to github. This prepares the ci-build as different than the release.
+22. update the IG project to the next patch version (third digit) and back to ci-build, and commit that to github. This prepares the ci-build as different than the release.
   * i.e., sushi-config.yaml, or the IG .xml if not using sushi
   * the `releaseLabel` will need to be `ci-build`
   * comment out the `date` (leave date unspecified and it will be the date you build the publication)
@@ -143,7 +144,8 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 24. redirect links to the former PDF to the new IG folder
 
 # history
-March 2022 -- moved to using go-publish. Which automates much, but does require things be setup perfectly.
+- March 2022 -- moved to using go-publish. Which automates much, but does require things be setup perfectly.
+- October 2022 -- changed to direct use of HL7 history template, with IHE customizations in publications repo
 
 This was transcribed from discussion on [zulip chat](https://chat.fhir.org/#narrow/stream/179252-IG-creation/topic/IG.20publication.3A.20registry.20.26.20history)
 
