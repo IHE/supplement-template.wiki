@@ -45,6 +45,9 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 	* the postfix is typically used to indicate releases leading up to the version specified
 	  * so `1.1.1-comment` is read as the public-comment release that will eventually become 1.1.1. 
     * after publication the version should be incremented at the patch level and postfixed with `-current`	 
+  * any dependency on other IGs should be version specific
+  * the `ig.ini` should be using a the released version of the IHE template (i.e., NOT `current`)
+    * `template = ihe.fhir.template`
 
 5. build your target IG as normal (past procedures would have also used the `-publish`, this is not needed now)
 ```
@@ -138,6 +141,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   * the `releaseLabel` will need to be `ci-build`
   * comment out the `date` (leave date unspecified and it will be the date you build the publication)
   * the `version` go to the next patch number, and add `-current`
+  * any dependency should change to `current`
 
 23. commit the changes to `ig-registry` to your fork and create pull-request to HL7 authorities. **Note** look for the IGs you are adding, there might be old and now improper entries for original PDF versions.
 
