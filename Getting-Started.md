@@ -55,6 +55,7 @@ This repository holds the IHE supplement template equivilant for use with the IG
 1. Create a dedicated GitHub Repo 
   - Ask John to create the Repo within https://github.com/IHE
   - John will make your repo based on this template
+  - John will set this public and assign the domain committee team to manage this repo
   - John will NOT hook that version into the auto-builder; but will do that as soon as you customize the identifiers (See Step 2)
   - The result is that every time you checkin updates to github the Implementation Guide build will be started on the hl7 build machine.
   - To track the success of these builds you must follow the FHIR chat committers-notification stream https://chat.fhir.org/#narrow/stream/179297-committers.2Fnotification
@@ -63,10 +64,7 @@ This repository holds the IHE supplement template equivilant for use with the IG
   - `ig.ini` -- id path needs to represent your project id (change `ihe.domain.profile`)
   - `canonical` -- must start with `https://profiles.ihe.net` --- yes it must be `https`, and yes it must be `profiles.ihe.net`. After that the domain folder and your profile folder
   - should also do these
-    - `package-list` -- `package-id`
-    - `publish.ini` -- `url` to your canonical url
     - `input/data/features.yml` -- to point at your repo rather than supplement-template
-    - `ihe-template-no-numbers/package/include/_append.fragment-header.html` to pick the committee icon (e.g. `ITI.png`, `PCC.png`, etc) where the png comes from the supplement-template
   - if you have any doubt, contact John
 3. Once you have customized the identifiers and committed that to your repo. Contact John again
   - John will setup the webhook to auto-build when you push updates with payload URL = `https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger`, and json content-type encoding. 
