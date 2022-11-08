@@ -17,8 +17,6 @@
 * ITI - [Metadata Handbook](http://github.com/IHE/IHE-MetadataHandbook)
 * ITI - [mCSD Whitepaper](http://github.com/IHE/mCSD-Whitepaper)
 * PCC - [Web Front Doors](http://github.com/IHE/PCC-web)
-* RAD - now have entry on profiles.ihe.net
-* DEV - now have entry on profiles.ihe.net
 * ITI - [SeR](https://github.com/IHE/ITI.SeR)
 
 ## Formal projects developing IG
