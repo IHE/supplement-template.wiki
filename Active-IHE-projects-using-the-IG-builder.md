@@ -33,7 +33,9 @@
 * RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
 * PaLM - RPC -- https://github.com/IHE/PaLM.RPC -- Alexander Goel
 * ITI - Scheduling -- https://github.com/IHE/ITI.Scheduling -- Vassil Peytchev
+* ITI - PCF - [Patient Consent on FHIR](https://github.com/IHE/ITI.PCF) -- John Moehrke
 * Connectathon - Test.Asbestos -- https://github.com/IHE/Test.Asbestos -- Sunil
+* RAD - RTC-IMR - [Realtime Communication for Interactive Multimedia Reporting](https://github.com/IHE/RAD.RTC-IMR) -- Kinson Ho
 
 ## Joint IHE and HL7 projects
 * PCC / HL7 -- SANER -- https://github.com/HL7/fhir-saner -- Keith Boone
@@ -55,7 +57,7 @@
 * ITI - ITI-Info -- http://github.com/IHE/ITI-Info
 * DEV - sdpi-fhir -- https://github.com/IHE/sdpi-fhir -- Todd Cooper
 * QRPH - ADX.COVID -- http://github.com/IHE/QRPH.ADX.COVID19 -- unknown?
-* ITI - WTF -- https://github.com/IHE/ITI.WTF -- Joe Lamy
+* ITI - Topologies -- https://github.com/IHE/ITI.WTF -- Joe Lamy & Spencer
 
 ## Committee repos
 * all - FHIR -- http://github.com/IHE/FHIR
