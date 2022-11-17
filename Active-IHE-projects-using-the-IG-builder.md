@@ -62,6 +62,7 @@
 * all - publications -- http://github.com/IHE/publications -- staging and tracking of all html publications to profiles.ihe.net
 * ITI - http://github.com/IHE/IT-Infrastructure
 * PCC - http://github.com/IHE/PCC
+  * EMS - http://github.com/ITI/EMS
 * QRPH - http://github.com/IHE/QRPH
 * DEV - http://github.com/IHE/DEV
 * Connectathon - http://github.com/IHE/smm-test-repository
