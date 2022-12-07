@@ -54,22 +54,9 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   _genonce 
 ```
 
-6. prepare your package-list.json and put into the website directory 
+6. prepare your `publication-request.json` -- (formerly package-list.json, which has been retired) 
   - keep this file revision controlled in root of the project github
-  - it needs to properly identify the project
-  - documentation on package-list.json https://confluence.hl7.org/display/FHIR/FHIR+IG+PackageList+doco
-  - this file needs to have a new entry describing the new publication version
-  - the last entry should have the `current` removed from it
-  - if publishing a non-milestone it is okay for multiple to be identified as current
-  - if this is a conversion of a formerly published PDF, then that last PDF version can be mentioned as the oldest history entry. The `path` should be to the version specific PDF (that with the date and version in the name of the PDF) 
-  - the `category` element should use one of the categories found in the IG registry, but can use something new.
-  - `sequence` - is the IHE lifecycle milestone, usually `Public Comment` or `Trial Implementation`
-  - `status` - must use a defined code - `ballot`, `trial-use`, `ci-build`. or others (see https://confluence.hl7.org/display/FHIR/FHIR+IG+PackageList+doco)
-  - `package-id` - must be the proper package-id
-  - `canonical` - must be the proper canonical (https://profiles.ihe.net ...)
-  - `title` - is the title to be shown in the IG registry - Indicate IHE - e.g. "IHE Mobile Access to Health Documents"
-  - `introduction` - is the (markdown) introduction to be shown in the IG registry - usually pulled from the front page of the IG 
-  - first entry should mention the continuous build. The path on build.fhir.org should not be https.
+  - documentation on [publication-request.json](https://confluence.hl7.org/display/FHIR/IG+Publication+Request+Documentation)
   
 7. if you have a publish.ini in the project, delete it. This is no longer used with -go-publish
 
