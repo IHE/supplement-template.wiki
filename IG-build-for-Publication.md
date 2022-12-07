@@ -83,17 +83,11 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   - the name of the branch is not too important. i tend to use my lastname-{project}. 
 
 13. Do publisher magic 
-  - TWO use-cases
-    - milestone -- when you want this new release to go into the profiles.ihe.net project and version folders
-	  - usually used for formal releases
-	- not milestone -- when you want the new version to go only into the version folder
-	  - usually for public-comments or temporary release for an event like connectathon
-	- thus usually using `-milestone` parameter shown below. but if not doing a milestone, then omit the `-milestone` parameter
   - execute this from the project folder -- i.e. why `-source .`
   - the paths you give to the publisher need to be full paths. It does not support relative paths (e.g. can't say '..\ig-registry') *This is a bug that might eventually be fixed.*
   - example below shows using full paths to the four repos mentioned above. adjust as you might need.
 ```
-  java -jar input-cache\publisher.jar -go-publish -source . -destination C:\Users\john.moehrke\Git\publications -registry C:\Users\john.moehrke\Git\ig-registry\fhir-ig-list.json -history C:\Users\john.moehrke\Git\fhir-ig-history-template
+  java -jar input-cache\publisher.jar -go-publish -source . -destination C:\Users\johnm\git\publications -registry C:\Users\johnm\git\ig-registry\fhir-ig-list.json -history C:\Users\johnm\git\fhir-ig-history-template
 ```
   - make sure it succeeded. 
   - make sure it updated the destination project folder as expected (root and version folders)
