@@ -93,7 +93,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   - the paths you give to the publisher need to be full paths. It does not support relative paths (e.g. can't say '..\ig-registry') *This is a bug that might eventually be fixed.*
   - example below shows using full paths to the four repos mentioned above. adjust as you might need.
 ```
-  java -jar input-cache\publisher.jar -go-publish -source . -destination C:\Users\john.moehrke\Git\publications -registry C:\Users\john.moehrke\Git\ig-registry\fhir-ig-list.json -history C:\Users\john.moehrke\Git\fhir-ig-history-template -milestone
+  java -jar input-cache\publisher.jar -go-publish -source . -destination C:\Users\john.moehrke\Git\publications -registry C:\Users\john.moehrke\Git\ig-registry\fhir-ig-list.json -history C:\Users\john.moehrke\Git\fhir-ig-history-template
 ```
   - make sure it succeeded. 
   - make sure it updated the destination project folder as expected (root and version folders)
