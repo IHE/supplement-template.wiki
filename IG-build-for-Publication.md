@@ -1,4 +1,4 @@
-This process that works today, might not work tomorrow. History proves this breaks often. **Now using `-go-publish` **
+This process that works today, might not work tomorrow. History proves this breaks often. 
 
 The formal process that HL7 uses will evolve, and that evolution will likely break things
 * [HL7 Process+for+Publishing+a+FHIR+IG](https://confluence.hl7.org/display/FHIR/HL7+Process+for+Publishing+a+FHIR+IG)
