@@ -89,7 +89,8 @@ This repository holds the IHE supplement template equivilant for use with the IG
   - Errors must be resolved
   - Warnings and Info should be resolved. They are indications of quality concerns.
   - Warnings and Info can be suppressed using the `input/ignoreWarnings.txt`. suppressing should only be done once you have confirmed that you intend that Warning or Info.
-  
+10. When approaching a publication request, the `publication-request.json` would need to be updated. See [HL7 instructions on publication-request.json format](https://confluence.hl7.org/display/FHIR/IG+Publication+Request+Documentation)
+
 If you have questions, need help with modeling, or can improve these instructions. Please reach out.
   
 ## WORD to IG
