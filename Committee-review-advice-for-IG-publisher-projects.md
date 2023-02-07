@@ -10,7 +10,7 @@ The overall process should be considered the same as our [historic process](http
   * For those domains without a mature Technical Framework, you might choose to not use manual header numbering. This decision is domain specific, and the ramifications have not been discussed at the governance level.
 * The same Actor, Transaction, Glossary, and Content management should also be done. There is an other.md/html with the section necessary for publication and harmonization of the Actor, Transaction, Glossary, and Content into broader registry.
 
-# Pre Public Comment
+# Pre-Public Comment
 
 This phase covers the initial writing up to the point that the committee has approved the Implementation Guide for publication. The Publication process is managed by @marylj.
 
@@ -31,7 +31,7 @@ This phase covers the initial writing up to the point that the committee has app
 * Determine if your committee and community will be submitting public-comments using GitHub issues. This is enabled with the IG publisher `input/data/features.yml`. The community members might not have GitHub accounts, which is required to submit an issue. Thus IHE continues to support submitting comments using the historic form and spreadsheet.
 * During Public-Comment it is best to not resolve any issues. This because your public might be able to see the issues entered by others and thus chose to not duplicate an issue again. 
 
-# Trial Implementation and beyond
+# Trial Implementation and Beyond
 
 * All comments should be resolved using GitHub issues. 
 * Where many comments are submitted using the comment form or spreadsheet submission; one issue could summarize and point at the tracking spreadsheet. 
