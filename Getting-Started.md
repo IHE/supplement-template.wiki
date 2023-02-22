@@ -106,7 +106,7 @@ If you have an IHE Profile in supplement form, use the following guidance to con
 2. convert your word document to markdown  (John would be happy to do the conversion)
   - you should find a directory "narrative-source" in your new repo (if not, see step 1)
   - copy your supplement (docx) into the narrative-source directory (must be docx format. If not, then use word to covert to docx)
-  - use pandoc to export to markdown  http://pandoc.com 
+  - use pandoc to export to markdown  http://pandoc.org
   - you will need to install pandoc, or find someone who can do the one-time coversion for you (ask John)
   - given a supplement filename of "your-supplement.docx"
   - pandoc -t gfm --extract-media . -o your-supplement.md your-supplement.docx
