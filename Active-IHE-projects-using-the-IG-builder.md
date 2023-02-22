@@ -36,6 +36,8 @@
 * Connectathon - Test.Asbestos -- https://github.com/IHE/Test.Asbestos -- Sunil
 * RAD - RTC-IMR - [Realtime Communication for Interactive Multimedia Reporting](https://github.com/IHE/RAD.RTC-IMR) -- Kinson Ho
 * DEV - SDPi - https://github.com/IHE/DEV.SDPi -- David Gregorczyk @d-gregorczk
+* ITI - ITI.NPFS -- https://github.com/IHE/ITI.NPFS -- Gregorio Canal
+* ITI - ITI.DSUBm -- https://github.com/IHE/ITI.DSUBm -- Gregorio Canal
 
 ## Joint IHE and HL7 projects
 * PCC / HL7 -- SANER -- https://github.com/HL7/fhir-saner -- Keith Boone
