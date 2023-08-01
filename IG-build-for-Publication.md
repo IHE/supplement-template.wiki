@@ -76,6 +76,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   - this is the staging and revision control for the https://profiles.ihe.net
   - if you previously had a clone, make sure it is fully updated
   - you might need to create an empty ig-build-zips folder if one does not exist.
+  - If this is a new IG, then you need to edit the publications/publish-setup.json and add to the `layout-rules` the details for this new ig.
 
 11. Create a local branch on the `publications` local clone repository
   - this helps with managing failures during the build, as you will need to revert to previous if anything goes wrong in the next step.
