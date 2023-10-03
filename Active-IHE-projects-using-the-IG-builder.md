@@ -5,10 +5,12 @@
 * ITI - [PDQm](https://github.com/IHE/ITI.PDQm) -- Dave Pyke / John Moehrke
 * ITI - [MHDS](https://github.com/IHE/ITI.MHDS) -- John Moehrke
 * ITI - [mCSD](https://github.com/IHE/ITI.mCSD) -- Luke Duncan
-* ITI - [BasicAudit](https://github.com/IHE/ITI.BasicAudit) -- John Moehrke
+* ITI - [BALP](https://github.com/IHE/ITI.BasicAudit) -- John Moehrke
 * ITI - [PMIR](https://github.com/IHE/ITI.PMIR) -- Luke Duncan
 * RAD - [IMR](https://github.com/IHE/RAD.IMR) -- Kinson Ho 
 * ITI - [SVCM](https://github.com/IHE/ITI.SVCM) -- Luke Duncan
+* ITI - [PCF](https://github.com/IHE/ITI.PCF) -- John Moehrke
+* ITI - [mXDE](https://github.com/IHE/ITI.mXDE) -- John Moehrke
 
 ### Formal published non-IG html
 * ALL - [staging GitHub Repo for profiles.ihe.net](https://github.com/ITI/publications)
@@ -31,13 +33,13 @@
 * RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
 * PaLM - RPC -- https://github.com/IHE/PaLM.RPC -- Alexander Goel
 * ITI - Scheduling -- https://github.com/IHE/ITI.Scheduling -- Vassil Peytchev
-* ITI - PCF - [Patient Consent on FHIR](https://github.com/IHE/ITI.PCF) -- John Moehrke
-* ITI - mXDE - -- https://github.com/IHE/ITI.mXDE -- Mary
 * Connectathon - Test.Asbestos -- https://github.com/IHE/Test.Asbestos -- Sunil
 * RAD - RTC-IMR - [Realtime Communication for Interactive Multimedia Reporting](https://github.com/IHE/RAD.RTC-IMR) -- Kinson Ho
 * DEV - SDPi - https://github.com/IHE/DEV.SDPi -- David Gregorczyk @d-gregorczk
 * ITI - NPFS -- https://github.com/IHE/ITI.NPFS -- Gregorio Canal
-* ITI - DSUBm -- https://github.com/IHE/ITI.DSUBm -- Gregorio Canal
+* ITI - DSUBm -- https://github.com/IHE/ITI.DSUBm -- Stefano Contento
+* RAD - IRA -- https://github.com/IHE/RAD.IRA -- Kinson Ho
+* ITI - sIPS -- https://github.com/IHE/ITI.sIPS -- John Moehrke
 
 ## Joint IHE and HL7 projects
 * PCC / HL7 -- SANER -- https://github.com/HL7/fhir-saner -- Keith Boone
