@@ -35,7 +35,7 @@
 * ITI - Scheduling -- https://github.com/IHE/ITI.Scheduling -- Vassil Peytchev
 * Connectathon - Test.Asbestos -- https://github.com/IHE/Test.Asbestos -- Sunil
 * RAD - RTC-IMR - [Realtime Communication for Interactive Multimedia Reporting](https://github.com/IHE/RAD.RTC-IMR) -- Kinson Ho
-* DEV - SDPi - https://github.com/IHE/DEV.SDPi -- David Gregorczyk @d-gregorczk
+* DEV - SDPi - https://github.com/IHE/DEV.SDPi -- David Gregorczyk
 * ITI - NPFS -- https://github.com/IHE/ITI.NPFS -- Gregorio Canal
 * ITI - DSUBm -- https://github.com/IHE/ITI.DSUBm -- Stefano Contento
 * RAD - IRA -- https://github.com/IHE/RAD.IRA -- Kinson Ho
