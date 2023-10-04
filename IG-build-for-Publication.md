@@ -80,8 +80,9 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
 11. Create a local branch on the `publications` local clone repository
   - this helps with managing failures during the build, as you will need to revert to previous if anything goes wrong in the next step.
   - in TortoisGit - Right click --> TortoisGit --> Create Branch...
-  - the name of the branch is not too important. i tend to use my lastname-{project}. 
-  - If this is a new IG, then you need to edit the publications/publish-setup.json and add to the `layout-rules` the details for this new ig.
+  - the name of the branch is not too important. I tend to use my lastname-{project}. 
+
+12. If this is a new IG, then you need to edit the `publications/publish-setup.json` and add to the `layout-rules` the details for this new IG.
 
 13. Do publisher magic 
   - execute this from the project folder -- i.e. why `-source .`
