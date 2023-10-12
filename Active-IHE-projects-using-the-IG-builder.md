@@ -11,6 +11,7 @@
 * ITI - [SVCM](https://github.com/IHE/ITI.SVCM) -- Luke Duncan
 * ITI - [PCF](https://github.com/IHE/ITI.PCF) -- John Moehrke
 * ITI - [mXDE](https://github.com/IHE/ITI.mXDE) -- John Moehrke
+* RAD - IRA -- https://github.com/IHE/RAD.IRA -- Kinson Ho
 
 ### Formal published non-IG html
 * ALL - [staging GitHub Repo for profiles.ihe.net](https://github.com/ITI/publications)
@@ -18,27 +19,27 @@
 * ITI - [HIE Whitepaper](https://github.com/IHE/HIE-Whitepaper)
 * ITI - [Metadata Handbook](http://github.com/IHE/IHE-MetadataHandbook)
 * ITI - [mCSD Whitepaper](http://github.com/IHE/mCSD-Whitepaper)
-* PCC - [Web Front Doors](http://github.com/IHE/PCC-web)
 * ITI - [SeR](https://github.com/IHE/ITI.SeR)
+* PCC - [Web Front Doors](http://github.com/IHE/PCC-web)
 
 ## Formal projects developing IG
 * Pharm - Pharm-mma -- https://github.com/IHE/pharm-mma -- Jose Costa Teixeira
 * Pharm - pharm-ader -- https://github.com/IHE/pharm-ader -- Jose Costa Teixeira
 * QRPH - QORE -- https://github.com/IHE/QRPH.QORE -- Andrea Fourquet
 * QRPH - VRDR -- https://github.com/IHE/QRPH.VRDR -- Andrea Fourquet
+* QRPH - BFDR-E -- https://github.com/IHE/QRPH.BFDR-E -- Andrea Fourquet
 * PCC - DCP -- https://github.com/IHE/DCP -- Bryn Rhodes
 * PCC - PCS -- https://github.com/IHE/PCC.PCS -- Andrea Fourquet
 * PCC - RIPT -- https://github.com/IHE/PCC.RIPT -- Andrea Fourquet
 * PCC - RECON -- https://github.com/IHE/RECON -- Andrea Fourquet
 * RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
 * PaLM - RPC -- https://github.com/IHE/PaLM.RPC -- Alexander Goel
-* ITI - Scheduling -- https://github.com/IHE/ITI.Scheduling -- Vassil Peytchev
 * Connectathon - Test.Asbestos -- https://github.com/IHE/Test.Asbestos -- Sunil
 * RAD - RTC-IMR - [Realtime Communication for Interactive Multimedia Reporting](https://github.com/IHE/RAD.RTC-IMR) -- Kinson Ho
 * DEV - SDPi - https://github.com/IHE/DEV.SDPi -- David Gregorczyk
+* ITI - Scheduling -- https://github.com/IHE/ITI.Scheduling -- Vassil Peytchev
 * ITI - NPFS -- https://github.com/IHE/ITI.NPFS -- Gregorio Canal
 * ITI - DSUBm -- https://github.com/IHE/ITI.DSUBm -- Stefano Contento
-* RAD - IRA -- https://github.com/IHE/RAD.IRA -- Kinson Ho
 * ITI - sIPS -- https://github.com/IHE/ITI.sIPS -- John Moehrke
 
 ## Joint IHE and HL7 projects
