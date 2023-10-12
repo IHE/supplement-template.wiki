@@ -7,11 +7,11 @@
 * ITI - [mCSD](https://github.com/IHE/ITI.mCSD) -- Luke Duncan
 * ITI - [BALP](https://github.com/IHE/ITI.BasicAudit) -- John Moehrke
 * ITI - [PMIR](https://github.com/IHE/ITI.PMIR) -- Luke Duncan
-* RAD - [IMR](https://github.com/IHE/RAD.IMR) -- Kinson Ho 
 * ITI - [SVCM](https://github.com/IHE/ITI.SVCM) -- Luke Duncan
 * ITI - [PCF](https://github.com/IHE/ITI.PCF) -- John Moehrke
 * ITI - [mXDE](https://github.com/IHE/ITI.mXDE) -- John Moehrke
-* RAD - IRA -- https://github.com/IHE/RAD.IRA -- Kinson Ho
+* RAD - [IMR](https://github.com/IHE/RAD.IMR) -- Kinson Ho 
+* RAD - [IRA](https://github.com/IHE/RAD.IRA) -- Kinson Ho
 
 ### Formal published non-IG html
 * ALL - [staging GitHub Repo for profiles.ihe.net](https://github.com/ITI/publications)
