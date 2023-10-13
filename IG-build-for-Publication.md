@@ -130,6 +130,8 @@ java -Dfile.encoding-UTF-8 -jar input-cache\publisher.jar -go-publish -source {p
 
 24. redirect links to the former PDF to the new IG folder
 
+25. make sure there is a [Profiles page on the http://wiki.ihe.net](https://wiki.ihe.net/index.php/Profiles). This wiki listing is referenced in the ISO standard for the IHE process.
+
 # history
 - March 2022 -- moved to using go-publish. Which automates much, but does require things be setup perfectly.
 - October 2022 -- changed to direct use of HL7 history template, with IHE customizations in publications repo
