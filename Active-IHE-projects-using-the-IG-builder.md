@@ -41,6 +41,10 @@
 * ITI - NPFS -- https://github.com/IHE/ITI.NPFS -- Gregorio Canal
 * ITI - DSUBm -- https://github.com/IHE/ITI.DSUBm -- Stefano Contento
 * ITI - sIPS -- https://github.com/IHE/ITI.sIPS -- John Moehrke
+* PCC - mAPS -- https://github.com/IHE/PCC.mAPS -- Andrea Fourquet
+* PCC - mAPS.US -- https://github.com/IHE/PCC.mAPS.us -- Andrea Fourquet
+* PCC - SDOH.RSQ -- https://github.com/IHE/PCC.SDOH.RSQ -- Vassil Peytchev
+* QRPH - VRDR -- https://github.com/IHE/QRPH.VRDR (forked from https://github.com/HL7/vrdr) -- Andrea Fourquet
 
 ## Joint IHE and HL7 projects
 * PCC / HL7 -- SANER -- https://github.com/HL7/fhir-saner -- Keith Boone
