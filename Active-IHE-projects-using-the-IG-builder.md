@@ -10,8 +10,12 @@
 * ITI - [SVCM](https://github.com/IHE/ITI.SVCM) -- Luke Duncan
 * ITI - [PCF](https://github.com/IHE/ITI.PCF) -- John Moehrke
 * ITI - [mXDE](https://github.com/IHE/ITI.mXDE) -- John Moehrke
+* ITI - [NPFS](https://github.com/IHE/ITI.NPFS) -- Gregorio Canal
+* ITI - [DSUBm](https://github.com/IHE/ITI.DSUBm) -- Stefano Contento
+* ITI - [sIPS](https://github.com/IHE/ITI.sIPS) -- John Moehrke
 * RAD - [IMR](https://github.com/IHE/RAD.IMR) -- Kinson Ho 
 * RAD - [IRA](https://github.com/IHE/RAD.IRA) -- Kinson Ho
+* RAD - [RTC-IMR](https://github.com/IHE/RAD.RTC-IMR) -- Kinson Ho
 
 ### Formal published non-IG html
 * ALL - [staging GitHub Repo for profiles.ihe.net](https://github.com/ITI/publications)
@@ -21,6 +25,8 @@
 * ITI - [mCSD Whitepaper](http://github.com/IHE/mCSD-Whitepaper)
 * ITI - [SeR](https://github.com/IHE/ITI.SeR)
 * PCC - [Web Front Doors](http://github.com/IHE/PCC-web)
+* ITI - [Topologies](https://github.com/IHE/ITI.Topologies) -- Joe Lamy & Spencer
+* ITI - [SNIF](http://github.com/IHE/SNIF)
 
 ## Formal projects developing IG
 * Pharm - Pharm-mma -- https://github.com/IHE/pharm-mma -- Jose Costa Teixeira
@@ -35,12 +41,8 @@
 * RO - XRTS-- https://github.com/IHE/RO.XRTS -- Martin von Siebenthal
 * PaLM - RPC -- https://github.com/IHE/PaLM.RPC -- Alexander Goel
 * Connectathon - Test.Asbestos -- https://github.com/IHE/Test.Asbestos -- Sunil
-* RAD - RTC-IMR - [Realtime Communication for Interactive Multimedia Reporting](https://github.com/IHE/RAD.RTC-IMR) -- Kinson Ho
 * DEV - SDPi - https://github.com/IHE/DEV.SDPi -- David Gregorczyk
 * ITI - Scheduling -- https://github.com/IHE/ITI.Scheduling -- Vassil Peytchev
-* ITI - NPFS -- https://github.com/IHE/ITI.NPFS -- Gregorio Canal
-* ITI - DSUBm -- https://github.com/IHE/ITI.DSUBm -- Stefano Contento
-* ITI - sIPS -- https://github.com/IHE/ITI.sIPS -- John Moehrke
 * PCC - mAPS -- https://github.com/IHE/PCC.mAPS -- Andrea Fourquet
 * PCC - mAPS.US -- https://github.com/IHE/PCC.mAPS.us -- Andrea Fourquet
 * PCC - SDOH.RSQ -- https://github.com/IHE/PCC.SDOH.RSQ -- Vassil Peytchev
@@ -65,11 +67,9 @@
 * PCC - RECON -- http://github.com/IHE/RECON --- stale?
 * PCC - CDA-DSS -- http://github.com/IHE/CDA-DSS --- stale?
 * PCC - IPS -- http://github.com/IHE/IPS --- stale?
-* ITI - SNIF -- http://github.com/IHE/SNIF
 * ITI - ITI-Info -- http://github.com/IHE/ITI-Info
 * DEV - sdpi-fhir -- https://github.com/IHE/sdpi-fhir -- Todd Cooper
 * QRPH - ADX.COVID -- http://github.com/IHE/QRPH.ADX.COVID19 -- unknown?
-* ITI - Topologies -- https://github.com/IHE/ITI.WTF -- Joe Lamy & Spencer
 * ITI - [DSG - JSON Signature](https://github.com/IHE/ITI.DSGj)
 
 ## Committee repos
