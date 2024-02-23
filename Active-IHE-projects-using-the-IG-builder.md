@@ -70,6 +70,7 @@
 * DEV - sdpi-fhir -- https://github.com/IHE/sdpi-fhir -- Todd Cooper
 * QRPH - ADX.COVID -- http://github.com/IHE/QRPH.ADX.COVID19 -- unknown?
 * ITI - Topologies -- https://github.com/IHE/ITI.WTF -- Joe Lamy & Spencer
+* ITI - [DSG - JSON Signature](https://github.com/IHE/ITI.DSGj)
 
 ## Committee repos
 * all - FHIR -- http://github.com/IHE/FHIR
