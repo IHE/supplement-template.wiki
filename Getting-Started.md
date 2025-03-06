@@ -10,13 +10,13 @@ This is a collaborative process, so if you see ways to make any part of the proc
 
 This IG is self documenting and is available on the continuous build site as http://build.fhir.org/ig/IHE/supplement-template/branches/master/index.html. Note that a copy of the normal word DOCX supplement template is available here as [suppl_template.md](./suppl_template.md).
 
-# Overall organization
+## Overall organization
 ![](https://github.com/IHE/supplement-template/wiki/SupplementOrganization.svg)
 
-## Volume 1: Use-Case Analysis
+### Volume 1: Use-Case Analysis
 This section contains the Use-Case Analysis and breakdown into Actors, Transactions, Options, and Groupings 
 
-## Volume 2: Transactions
+### Volume 2: Transactions
 When a Supplement defines transactions they will be defined in Volume 2. A Transaction is given a unique identifier with the form <domain>'-'<number>. Where this is assigned by the domain committee. The unique number does not need to appear anywhere in the network transaction, but sometimes it is useful.
 
 Transactions are made up of 1 or more messages. Each Message is made up of a Trigger, Message Encoding, and Expected Actions. 
@@ -25,37 +25,33 @@ The Transaction might define vocabulary, security-considerations, or other trans
 
 For FHIR, the Message Encoding is usually defined by one or more StructureDefinition profiles
 
-## Volume 3: Content
+### Volume 3: Content
 When a Supplement defines transaction independent content it will be defined in Volume 3. For example CDA Documents, FHIR Documents, XDW Workflows, etc.
 
 The content binding to transactions might require definitions of things like Document Sharing Metadata.
 
 The XDS Metadata model and encoding into eb-Reg and into FHIR are an example.
 
-## Volume 4: National Extensions
+### Volume 4: National Extensions
 When a region defines constraints for use within that region they will be defined in Volume 4. Volume 4 tends to be legacy, as a nested Implementation Guide fulfills this use-case in a more general way. Thus Volume 4 is discouraged with preference to nested Implementation Guides.
 
-## Artifacts
+### Artifacts
 When computable constraint definitions (e.g., StructureDefinition, CapabilityStatement, etc) are defined, they will appear in Volume 5. This Volume is automatically created by the Implementation Guide publisher.
 
 References to these artifacts is encouraged in the other portions of the Implementation Guide.
 
-## Other
+### Other
 
-### Test Plan
+#### Test Plan
 The Test Plan should be defined for all Implementation Guides. It must minimally define the overall intended plan for testing. This plan may define scenarios using ExampleScenario or Cucumber. This plan should be broken down into unit tests (usually leveraging StructureDefinition validation), and Integration tests (which test a set of steps among multiple actors). 
 
-### Changes to Other IHE Specifications
+#### Changes to Other IHE Specifications
 This section indicates modificationns to other IHE specifications or to the General Introduction Appendices (e.g., Actors and/or Transactions).
 
-### Download and Analysis
+#### Download and Analysis
 This section provides information on how to download the entire IG. 
 
-## Mapping structure to IG
-
-TODO fill in mapping of the above concepts to the supplement template recommended menu and file structure
-
-# Step by step
+## Step by step for IG authors
 This repository holds the IHE supplement template equivilant for use with the IG publisher. 
 
 1. Create a dedicated GitHub Repo 
@@ -96,10 +92,12 @@ This repository holds the IHE supplement template equivilant for use with the IG
   - Warnings and Info should be resolved. They are indications of quality concerns.
   - Warnings and Info can be suppressed using the `input/ignoreWarnings.txt`. suppressing should only be done once you have confirmed that you intend that Warning or Info.
 10. When approaching a publication request, the `publication-request.json` would need to be updated. See [HL7 instructions on publication-request.json format](https://confluence.hl7.org/display/FHIR/IG+Publication+Request+Documentation)
+11. You must still create a [Profiles page on the IHE Wiki](https://wiki.ihe.net/index.php/Profiles). This page can be mostly the template with changed title, short description, and link to the formal publication. Any replication here will need to be kept insync, so keep it minimal. Make sure you select the right categories, and add your profile to the profiles page.
 
 If you have questions, need help with modeling, or can improve these instructions. Please reach out.
   
 ## WORD to IG
+
 If you have an IHE Profile in supplement form, use the following guidance to convert it to a IG.
 
 1. Follow the startup above
