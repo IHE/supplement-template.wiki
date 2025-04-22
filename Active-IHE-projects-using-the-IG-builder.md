@@ -13,6 +13,7 @@
 * ITI - [NPFS](https://github.com/IHE/ITI.NPFS) -- Gregorio Canal
 * ITI - [DSUBm](https://github.com/IHE/ITI.DSUBm) -- Stefano Contento
 * ITI - [sIPS](https://github.com/IHE/ITI.sIPS) -- John Moehrke
+* ITI - [Scheduling](https://github.com/IHE/ITI.Scheduling) -- Vassil Peytchev
 * RAD - [IMR](https://github.com/IHE/RAD.IMR) -- Kinson Ho 
 * RAD - [IRA](https://github.com/IHE/RAD.IRA) -- Kinson Ho
 * RAD - [RTC-IMR](https://github.com/IHE/RAD.RTC-IMR) -- Kinson Ho
@@ -30,9 +31,12 @@
 * ITI - [Metadata Handbook](http://github.com/IHE/IHE-MetadataHandbook)
 * ITI - [mCSD Whitepaper](http://github.com/IHE/mCSD-Whitepaper)
 * ITI - [SeR](https://github.com/IHE/ITI.SeR)
-* PCC - [Web Front Doors](http://github.com/IHE/PCC-web)
+* ITI - [DSG - JSON Signature](https://github.com/IHE/ITI.DSGj)
 * ITI - [Topologies](https://github.com/IHE/ITI.Topologies) -- Joe Lamy & Spencer
 * ITI - [SNIF](http://github.com/IHE/SNIF)
+* PCC - [Web Front Doors](http://github.com/IHE/PCC-web)
+* RAD - [IRA](https://github.com/IHE/RAD.IRA)
+* RAD - [IMR](https://github.com/IHE/RAD.IMR)
 
 ## Formal projects developing IG
 * Pharm - Pharm-mma -- https://github.com/IHE/pharm-mma -- Jose Costa Teixeira
@@ -48,7 +52,6 @@
 * PaLM - RPC -- https://github.com/IHE/PaLM.RPC -- Alexander Goel
 * Connectathon - Test.Asbestos -- https://github.com/IHE/Test.Asbestos -- Sunil
 * DEV - SDPi - https://github.com/IHE/DEV.SDPi -- David Gregorczyk
-* ITI - Scheduling -- https://github.com/IHE/ITI.Scheduling -- Vassil Peytchev
 * PCC - SDOH.RSQ -- https://github.com/IHE/PCC.SDOH.RSQ -- Vassil Peytchev
 * QRPH - VRDR -- https://github.com/IHE/QRPH.VRDR (forked from https://github.com/HL7/vrdr) -- Andrea Fourquet
 * RAD - IDR -- https://github.com/IHE/RAD.IDR -- Kinson Ho
@@ -69,15 +72,14 @@
 * PCC - RECON -- http://github.com/IHE/RECON --- stale?
 * PCC - CDA-DSS -- http://github.com/IHE/CDA-DSS --- stale?
 * PCC - IPS -- http://github.com/IHE/IPS --- stale?
-* ITI - ITI-Info -- http://github.com/IHE/ITI-Info
 * DEV - sdpi-fhir -- https://github.com/IHE/sdpi-fhir -- Todd Cooper
 * QRPH - ADX.COVID -- http://github.com/IHE/QRPH.ADX.COVID19 -- unknown?
-* ITI - [DSG - JSON Signature](https://github.com/IHE/ITI.DSGj)
 
 ## Committee repos
 * all - FHIR -- http://github.com/IHE/FHIR
 * all - publications -- http://github.com/IHE/publications -- staging and tracking of all html publications to profiles.ihe.net
 * ITI - http://github.com/IHE/IT-Infrastructure
+* ITI - ITI-Info -- http://github.com/IHE/ITI-Info
 * PCC - http://github.com/IHE/PCC
   * EMS - http://github.com/ITI/EMS
 * QRPH - http://github.com/IHE/QRPH
