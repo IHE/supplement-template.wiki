@@ -16,6 +16,12 @@
 * RAD - [IMR](https://github.com/IHE/RAD.IMR) -- Kinson Ho 
 * RAD - [IRA](https://github.com/IHE/RAD.IRA) -- Kinson Ho
 * RAD - [RTC-IMR](https://github.com/IHE/RAD.RTC-IMR) -- Kinson Ho
+* PCC - [mAPS](https://github.com/IHE/PCC.mAPS) -- Andrea Fourquet
+* PCC - [mAPS.US](https://github.com/IHE/PCC.mAPS.us) -- Andrea Fourquet
+* PCC - [ODH](https://github.com/IHE/PCC.ODH) (forked from https://github.com/HL7/us-odh) -- Andrea Fourquet
+* PCC/ITI - [QEDm](https://github.com/IHE/QEDm) -- John Moehrke
+* QRPH - [mADX](https://github.com/IHE/QRPH.mADX) -- Andrea Fourquet
+
 
 ### Formal published non-IG html
 * ALL - [staging GitHub Repo for profiles.ihe.net](https://github.com/ITI/publications)
@@ -43,11 +49,8 @@
 * Connectathon - Test.Asbestos -- https://github.com/IHE/Test.Asbestos -- Sunil
 * DEV - SDPi - https://github.com/IHE/DEV.SDPi -- David Gregorczyk
 * ITI - Scheduling -- https://github.com/IHE/ITI.Scheduling -- Vassil Peytchev
-* PCC - mAPS -- https://github.com/IHE/PCC.mAPS -- Andrea Fourquet
-* PCC - mAPS.US -- https://github.com/IHE/PCC.mAPS.us -- Andrea Fourquet
 * PCC - SDOH.RSQ -- https://github.com/IHE/PCC.SDOH.RSQ -- Vassil Peytchev
 * QRPH - VRDR -- https://github.com/IHE/QRPH.VRDR (forked from https://github.com/HL7/vrdr) -- Andrea Fourquet
-* PCC - ODH -- https://github.com/IHE/PCC.ODH (forked from https://github.com/HL7/us-odh) -- Andrea Fourquet
 * RAD - IDR -- https://github.com/IHE/RAD.IDR -- Kinson Ho
 * QRPH - CCG -- https://github.com/IHE/QRPH.CCG -- Derek Ritz, Luke Duncan
 
@@ -60,7 +63,6 @@
 * Pharm - Pharmacy supply -- https://github.com/IHE/pharm-supply -- Jose Costa Teixeira
 
 ## Experimental and not IHE endorsed (likely advanced work toward a formal project)
-* PCC/ITI - QEDm -- https://github.com/IHE/QEDm -- tbd
 * PCC - ACDC -- https://github.com/IHE/ACDC -- Keith Boone
 
 ## Other repos not using IG builder
