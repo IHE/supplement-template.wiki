@@ -97,6 +97,7 @@ java -Dfile.encoding-UTF-8 -jar input-cache\publisher.jar -go-publish -source {p
   - make sure it updated the destination project folder as expected (root and version folders)
   - make sure it updated the destination fhir\package-feed.xml
   - make sure it updated the destination fhir\publication-feed.xml
+  - check that publication-feed.xml has all of the packages to be published indicated (e.g. building an R5 IG, and wanting the .r4 package also published)
 
 ** If any error happened... you will need to revert completely the publications repo, and delete the version folder where new files were added **  
 
