@@ -130,6 +130,8 @@ These need to be at zero for publications.
 
 It is common in IHE to have Open-Issues, especially during public-comment. A good approach is to create a github issue for each public-comment, and have your publication point at the github issues. This way a commenter can add their comment to the github issue.
 
+All other github issues should be resolved and closed. Any github issues other than those indicated as formal "Open-Issues" will prevent the publication.
+
 ### Publication Request
 
 Communicate with Mary when your committee has approved the IG for publication
@@ -141,6 +143,9 @@ Communicate with Mary when your committee has approved the IG for publication
 - Your build must build with no errors, warnings, info, or broken links
 - Fill out the `publication-request.json` would need to be updated. See [HL7 instructions on publication-request.json format](https://confluence.hl7.org/display/FHIR/IG+Publication+Request+Documentation)
   - important to give good details here as they are using in the publication announcements
+- all issues, other than [Open Issues](#open-issues) must be resolved and closed.
+
+Mary will review and improve the technical writing including spelling, punctuation, sentence structure, etc. These changes will be committed back to your domain committee repository with a pull-request to the co-chairs of that domain committee requested to approve.
 
 ### You must still create a wiki profiles page
 
