@@ -5,9 +5,9 @@ This article explains how to use the IG builder to publish IHE Profiles (supplem
 - General [Overall Organization](#overall-organization) that simply explains IHE supplement and technical framework layout and how those concepts map into an IG published implementation guide.
 - Step by step [instructions to authors](#step-by-step).
 - External references [for authors](#external-guidance-to-authors).
-- There is an open help meeting every other Monday at 10am central. The invite is sent to all committees, so you should have it. If not, let John know.
 
-This is a collaborative process, so if you see ways to make any part of the process better, please submit an issue, pull-request, or email JohnMoehrke@gmail.com.
+
+This is a collaborative process, so if you see ways to make any part of the process better, please submit an issue or pull-request.
 
 This IG is self documenting and is available on the [continuous build site](http://build.fhir.org/ig/IHE/supplement-template/branches/master/index.html). Note that a copy of the normal word DOCX supplement template is available here as [suppl_template.md](./suppl_template.md).
 
@@ -67,7 +67,7 @@ This repository holds the IHE supplement template equivalent for use with the IG
 
 ### Create a dedicated GitHub Repo
 
-- Ask John to create the Repo within https://github.com/IHE
+- Ask Mary to create the Repo within https://github.com/IHE
 - Repo name is {domain}.{acronym} generally
 - Your repo will be based on [the IHE supplement template](https://github.com/IHE/supplement-template)
 - Your repo will be set to public
@@ -81,9 +81,9 @@ This repository holds the IHE supplement template equivalent for use with the IG
 - `canonical` -- must start with `https://profiles.ihe.net` --- yes it must be `https`, and yes it must be `profiles.ihe.net`. After that the domain folder and your profile folder
 - `input/data/features.yml` -- to point at your repo rather than supplement-template
 
-### Once you have customized the identifiers and committed that to your repo. Contact John again
+### Once you have customized the identifiers and committed that to your repo. Contact Mary again
 
-- John will setup the webhook to auto-build when you push updates with payload URL = `https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger`, and json content-type encoding.
+- Mary will setup the webhook to auto-build when you push updates with payload URL = `https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger`, and json content-type encoding.
 - The result is that every time you checkin updates to github the Implementation Guide build will be started on the hl7 build machine.
 - Note that branches will build as their own CI build
 - To track the success of these builds you must follow the FHIR chat committers-notification stream https://chat.fhir.org/#narrow/stream/179297-committers.2Fnotification
@@ -164,11 +164,11 @@ Before Public-Comment the github repo will be open to updates from any of your d
 If you have an IHE Profile in supplement form, use the following guidance to convert it to a IG.
 
 1. Follow the startup above
-2. convert your word document to markdown  (John would be happy to do the conversion)
+2. convert your word document to markdown  (Mary would be happy to do the conversion)
   - you should find a directory "narrative-source" in your new repo (if not, see step 1)
   - copy your supplement (docx) into the narrative-source directory (must be docx format. If not, then use word to covert to docx)
   - use pandoc to export to markdown  http://pandoc.org
-  - you will need to install pandoc, or find someone who can do the one-time coversion for you (ask John)
+  - you will need to install pandoc, or find someone who can do the one-time conversion for you (ask Mary)
   - given a supplement filename of "your-supplement.docx"
   - pandoc -t gfm --extract-media . -o your-supplement.md your-supplement.docx
   - this your-supplement.md file will now be easy to copy-paste into the files needed for the IG build
