@@ -3,7 +3,7 @@
 This article explains how to use the IG builder to publish IHE Profiles (supplements). Organization of this article:
 
 - General [Overall Organization](#overall-organization) that simply explains IHE supplement and technical framework layout and how those concepts map into an IG published implementation guide.
-- Step by step [instructions to authors](#step-by-step).
+- Step by step [instructions to authors](#step-by-step-for-IG-authors).
 - External references [for authors](#external-guidance-to-authors).
 
 
