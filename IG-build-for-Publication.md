@@ -51,15 +51,15 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   * the `ig.ini` should be using a the released version of the IHE template (i.e., NOT `current`)
     * `template = ihe.fhir.template`
 
-5. build your target IG as normal (past procedures would have also used the `-publish`, this is not needed now)
+5. prepare your `publication-request.json` -- (formerly package-list.json, which has been retired) 
+  - keep this file revision controlled in root of the project github
+  - documentation on [publication-request.json](https://confluence.hl7.org/display/FHIR/IG+Publication+Request+Documentation)
+ 
+6. build your target IG as normal (past procedures would have also used the `-publish`, this is not needed now)
 ```
   _genonce 
 ```
-
-6. prepare your `publication-request.json` -- (formerly package-list.json, which has been retired) 
-  - keep this file revision controlled in root of the project github
-  - documentation on [publication-request.json](https://confluence.hl7.org/display/FHIR/IG+Publication+Request+Documentation)
-  
+ 
 7. if you have a publish.ini in the project, delete it. This is no longer used with -go-publish
 
 8. make local clones of the **HL7** fhir-ig-history-template https://github.com/HL7/fhir-ig-history-template
