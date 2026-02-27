@@ -52,6 +52,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
     * `template = ihe.fhir.template`
 
 5. prepare your `publication-request.json` -- (formerly package-list.json, which has been retired) 
+  - "sequence": "Publication",
   - keep this file revision controlled in root of the project github
   - documentation on [publication-request.json](https://confluence.hl7.org/display/FHIR/IG+Publication+Request+Documentation)
  
