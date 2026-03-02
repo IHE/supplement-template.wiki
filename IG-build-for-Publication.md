@@ -40,6 +40,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
     * trial-implementation will be `trial-use`
     * Continuous Integration build is `ci-build`
     * final-text (normative) will be `release`
+  * `status` must be `active`
   * the `date` should be the date you intend to be formal publication date (leave date unspecified and it will be the date you build the publication)
     * after publication the date should be set back to not specified
   * the `version` may be in semver format
