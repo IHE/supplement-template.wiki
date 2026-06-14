@@ -23,7 +23,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   $ _updatePublisher
 ```
 
-4. Set project specific release fields
+4. Set project specific release fields **(this should be done by authors/co-chairs before submitting for release)**
   * i.e., sushi-config.yaml, or the IG .xml if not using sushi
   * the `id` must be of the format ihe.{domain}.{project}
     * where this is all lowercase
@@ -50,12 +50,12 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
     * after publication the version should be incremented at the patch level and postfixed with `-current`	 
   * any dependency on other IGs should be version specific
   * the `ig.ini` should be using a the released version of the IHE template (i.e., NOT `current`)
-    * `template = ihe.fhir.template`
+    * `template = ihe.fhir.template` (if different, ask author/co-chairs why)
 
 5. prepare your `publication-request.json` -- (formerly package-list.json, which has been retired) 
   - "sequence": "Publication",
   - keep this file revision controlled in root of the project github
-  - documentation on [publication-request.json](https://confluence.hl7.org/display/FHIR/IG+Publication+Request+Documentation)
+  - documentation on [publication-request.json](https://confluence.hl7.org/display/FHIR/IG+Publication+Request+Documentation) - **to be done by authors/co-chairs**
  
 6. build your target IG as normal (past procedures would have also used the `-publish`, this is not needed now)
 ```
