@@ -2,7 +2,7 @@ This process that works today, might not work tomorrow. History proves this brea
 
 The formal process that HL7 uses will evolve, and that evolution will likely break things
 * [HL7 Process+for+Publishing+a+FHIR+IG](https://confluence.hl7.org/display/FHIR/HL7+Process+for+Publishing+a+FHIR+IG) - how HL7 does it
-* [HL7 Maintaining a FHIR IG Publication](https://confluence.hl7.org/display/FHIR/Maintaining+a+FHIR+IG+Publication) - some additional infp
+* [HL7 Maintaining a FHIR IG Publication](https://confluence.hl7.org/display/FHIR/Maintaining+a+FHIR+IG+Publication) - some additional info
 * [Elliot Silver explanation](https://www.argentixinfo.com/ig/howtopub/index.html)
 
 Here is pseudo-code (shell code) for what seems to work
