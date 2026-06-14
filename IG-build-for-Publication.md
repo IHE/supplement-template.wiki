@@ -1,8 +1,8 @@
 This process that works today, might not work tomorrow. History proves this breaks often. 
 
 The formal process that HL7 uses will evolve, and that evolution will likely break things
-* [HL7 Process+for+Publishing+a+FHIR+IG](https://confluence.hl7.org/display/FHIR/HL7+Process+for+Publishing+a+FHIR+IG)
-* [HL7 Maintaining a FHIR IG Publication](https://confluence.hl7.org/display/FHIR/Maintaining+a+FHIR+IG+Publication)
+* [HL7 Process+for+Publishing+a+FHIR+IG](https://confluence.hl7.org/display/FHIR/HL7+Process+for+Publishing+a+FHIR+IG) - how HL7 does it
+* [HL7 Maintaining a FHIR IG Publication](https://confluence.hl7.org/display/FHIR/Maintaining+a+FHIR+IG+Publication) - some additional infp
 * [Elliot Silver explanation](https://www.argentixinfo.com/ig/howtopub/index.html)
 
 Here is pseudo-code (shell code) for what seems to work
@@ -13,7 +13,7 @@ Given you have a target IG named "test-ig", in the XXX IHE domain, and it is at 
   * might need to clean out the %TEMP% and %TMP%
 
 2. make local clone of the target github repo (e.g. test-ig)
-  * if you already have a clone, make sure it is up-to-date (git pull)
+  * if you already have a clone, make sure it is up-to-date (git pull) - make sure on Main/Master
   * if you previously had built it locally, delete all folders created by builds 
     * `input-cache`, `output`, `temp`, `template`, `fsh-generated`, etc
 
