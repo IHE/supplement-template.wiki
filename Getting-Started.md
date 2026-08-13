@@ -67,24 +67,25 @@ This repository holds the IHE supplement template equivalent for use with the IG
 
 ### Create a dedicated GitHub Repo
 
-- Ask Mary to create the Repo within https://github.com/IHE
+- Ask Mary to create the Repo within https://github.com/IHE. Please provide
+  - GitHub user names of those who need access (the Technical Co-chairs will be added as maintainers)
 - Repo name is {domain}.{acronym}, generally
 - Your repo will be based on [the IHE supplement template](https://github.com/IHE/supplement-template)
 - Your repo will be set to public
 - Your repo will have write access to the given [domain committee team](https://github.com/orgs/IHE/teams) to manage this repo
 - Your repo will **NOT** be hooked into the auto-builder; but will do that as soon as you customize the identifiers (see Step 2)
 
-### customize the critical identifiers to your actual domain and profile. Minimally:
+### Customize the critical identifiers to your actual domain and profile. Minimally:
 
 - `sushi-config.yaml` -- `id`, `canonical`, `version`, `name`, `title`, `description`, `publisher`, and `contact`
 - `ig.ini` -- id path needs to represent your project id (change `ihe.domain.profile`)
-- `canonical` -- must start with `https://profiles.ihe.net` --- yes it must be `https`, and yes it must be `profiles.ihe.net`. After that the domain folder and your profile folder
+- `canonical` -- must start with `https://profiles.ihe.net` --- yes it must be `https`, and yes it must be `profiles.ihe.net`. After that, the domain folder and your profile folder
 - `input/data/features.yml` -- to point at your repo rather than supplement-template
 
 ### Once you have customized the identifiers and committed them to your repo, contact Mary again
 
 - Mary will setup the webhook to auto-build when you push updates with payload URL = `https://us-central1-fhir-org-starter-project.cloudfunctions.net/ig-commit-trigger`, and json content-type encoding
-- The result is that every time you checkin updates to GitHub, the Implementation Guide build will be started on the HL7 build machine
+- The result is that every time you check in updates to GitHub, the Implementation Guide build will be started on the HL7 build machine
 - Note that branches will build as their own CI build
 - To track the success of these builds, you must follow the FHIR chat committers-notification stream https://chat.fhir.org/#narrow/stream/179297-committers.2Fnotification
 
@@ -143,7 +144,7 @@ Communicate with Mary when your committee has approved the IG for publication
 - Your GitHub repo must have either master or main branch ONLY. Other branches need to be resolved either by merging or closing. All past branches should be deleted.
 - Your build must build with no errors, warnings, info, or broken links.
 - Fill out the `publication-request.json` would need to be updated. See [HL7 instructions on publication-request.json format](https://confluence.hl7.org/display/FHIR/IG+Publication+Request+Documentation).
-  - important to give good details here as they are using in the publication announcements.
+  - Important to give good details here as they are using in the publication announcements.
 - All issues, other than [Open Issues](#open-issues) must be resolved and closed.
 
 Mary will review and improve the technical writing, including spelling, punctuation, sentence structure, etc. These changes will be committed back to your domain committee repository with a pull-request. The co-chairs of that domain committee will be requested to approve.
@@ -182,7 +183,7 @@ If you have an IHE Profile in supplement form, use the following guidance to con
   - Having all tables as markdown is not mandatory
   - markdown tables will not appear with the table grid showing by default. Add the following as a line of text on the text line following your table "{: .grid }" This works for IG build as the content is highly processed by the build tools.
 6. The supplement-template that you copied has placeholders and a menu layout consistent with the IHE supplement template. You should be able to use a text editor and copy-paste the narrative from your supplement export markdown into these placeholder files. Add files as needed, for example, if your supplement had an extra section, appendix, etc.
-7. conformance resources (capabilityStatement, StructureDefinition, ValueSet, etc) and examples can be authored in xml or FSH format. 
+7. Conformance resources (capabilityStatement, StructureDefinition, ValueSet, etc) and examples can be authored in xml or FSH format. 
   - to use the FSH format, one does need to change the layout of the directory structure. Instructions for how to do this can be found elsewhere
 8. build - you can install the IG build tools and do the build locally. This has the advantage of being a little quicker, but not much. If you can't install tools on your machine, this is okay. When you push in GitHub to the IHE repository, it will trigger a build in the cloud. You can see the results, error log, qa report, etc., displayed in the Zulip chat stream dedicated to the cloud build. 
   - https://chat.fhir.org/#narrow/stream/179297-committers.2Fnotification
