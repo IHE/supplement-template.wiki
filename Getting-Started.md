@@ -67,13 +67,14 @@ This repository holds the IHE supplement template equivalent for use with the IG
 
 ### Create a dedicated GitHub Repo
 
-- Ask Mary to create the Repo within https://github.com/IHE. Please provide
-  - GitHub user names of those who need access (the Technical Co-chairs will be added as maintainers)
-- Repo name is {domain}.{acronym}, generally
-- Your repo will be based on [the IHE supplement template](https://github.com/IHE/supplement-template)
-- Your repo will be set to public
-- Your repo will have write access to the given [domain committee team](https://github.com/orgs/IHE/teams) to manage this repo
-- Your repo will **NOT** be hooked into the auto-builder; but will do that as soon as you customize the identifiers (see Step 2)
+- Ask Mary to create the Repo within https://github.com/IHE.
+  - Please provide GitHub user names of those who need access (the Technical Co-chairs will be added as maintainers)
+  - Repo name is {domain}.{acronym}, generally
+  - Your repo will be based on [the IHE supplement template](https://github.com/IHE/supplement-template)
+  - Your repo will be set to public
+  - Include all branches = no (off)
+  - Your repo will have write access to the given [domain committee team](https://github.com/orgs/IHE/teams) to manage this repo
+  - Your repo will **NOT** be hooked into the auto-builder; but will do that as soon as you customize the identifiers (see Step 2)
 
 ### Customize the critical identifiers to your actual domain and profile. Minimally:
 
